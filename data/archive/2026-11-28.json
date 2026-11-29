@@ -1,0 +1,258 @@
+{
+  "date": "2026-11-28",
+  "generated_at": "2026-11-28T04:23:20.193566+00:00",
+  "ai_generated": false,
+  "machine_translated": true,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.15.1 移动版（公共）",
+      "summary": "包括 Obsidian Desktop v1.15.1 之前的所有新功能和错误修复。新增 添加了 Web 查看器核心插件。在其设置中打开“打开外部链接”后，网页链接将在应用程序内浏览器中打开，该浏览器会在笔记上向上滑动。 Android：添加了“查看笔记”主屏幕小部件，用于显示笔记的内容，取代了“打开笔记”小部件。 iOS：在快速捕获主屏幕小部件中添加了Obsidian图块。改进管理...",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-11-12T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-11-12-mobile-v1.15.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.15.1 桌面版（公共）",
+      "summary": "新搜索添加了相关性排序选项，可根据查询的最佳匹配对注释进行排序。改进 搜索 其他视图中的搜索和搜索过滤器（例如反向链接、大纲和书签）现在会忽略重音符号，因此咖啡馆会找到咖啡馆。搜索和建议现在将 ø 、 ł 、 đ 、 ð 、 ħ 和 ı 视为 o 、 l 、 d 、 d 、 h 和 i ，并将 ß 、 æ 、 œ 和 þ 视为 ss 、 ae 、 oe 和 th ，这有助于德语、法语、丹麦语、挪威语、波兰语、克罗地亚语……",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-11-12T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 2026 年 10 月",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，我们就......",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian插件的未来",
+      "summary": "今天，我们很高兴推出Obsidian社区，这是Obsidian插件和主题的新目录和开发人员仪表板。自 2020 年 Obsidian API 发布以来，我们出色的社区已经创建了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿！我们的目标是让任何人都能轻松、安全地构建、分发、发现和使用插件和主题。今天的发布会是……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian-plugin-dev-kit：从一个开发依赖项构建、扫描、测试和发布插件",
+      "summary": "大家好。我维护三个插件：Snipsy、Dashy 和 Garmy。每个都有自己的构建脚本、lint 配置、发布脚本和测试工具，而且它们都在漂移。移动版本的修复涉及三个插件中的两个；第三个是为 Node 捆绑的，引入了读取 process.env 的代码，但在每部手机上都失败了，而桌面工作正常。我将共享工具移至一个开发依赖项，obsidian-plugin-dev-kit (CLI opdk)，以及所有…",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-11-14T15:00:08+00:00",
+      "url": "https://forum.obsidian.md/t/obsidian-plugin-dev-kit-build-scan-test-and-release-a-plugin-from-one-dev-dependency/121945",
+      "image": "",
+      "author": "dimagious",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "1.15.1",
+      "summary": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-11-12T15:43:18+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Multiplayer、PDF annotation。观察到列表变化。 新出现：Native interface for mobile。 移出旧列表：iOS native interface。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-11-27T04:38:12.714124+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "Clay 借助 Codex 和 ChatGPT 帮助销售团队获胜",
+      "summary": "ChatGPT 和 Codex 集成可帮助 Clay 的用户研究交易并将数据转化为进入市场的策略，并由 GPT-6 模型处理推理。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-11-24T00:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "让 Trainium3 走上正轨：使用 LTX-2.5 生成视频",
+      "summary": "",
+      "source": "Hugging Face",
+      "published_at": "2026-11-27T00:00:00+00:00",
+      "url": "https://huggingface.co/blog/video-trainium3",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "GPT-6 模型展示了内在的蛋白质设计能力",
+      "summary": "GPT-6 模型使用推理和代码设计蛋白质结构和序列。实验室测试发现了五个目标之间结合的证据。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-11-24T13:00:00+00:00",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "Richpanel 帮助公司在 30 天内自动化实现 50% 的支持",
+      "summary": "Richpanel 使用 GPT-6 Astra 和 GPT-6.1 Sol 为其 AI 支持代理配备工具和程序，并使用 GPT-6 Luna 进行对话。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-11-23T08:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "代码覆盖率上传现在标记无效的报告格式",
+      "summary": "GitHub 代码质量 upload-code-coverage 操作现在会检查您的覆盖率报告是否采用 Cobertura XML 格式。如果它不是受支持的格式，则上传步骤将失败，并且……代码覆盖率上传现在标记无效报告格式的帖子首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-11-23T15:28:36+00:00",
+      "url": "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "Copilot 代码审查计费将默认由组织承担",
+      "summary": "如果您尚未选择如何对拥有 Copilot 许可证的成员进行 Copilot 代码审查计费，则这些审查将从 2026 年 12 月 30 日开始向您的组织计费。为了保持……Copilot 代码审查后计费将默认向首先出现在 GitHub 博客 上的组织计费。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-11-25T22:18:03+00:00",
+      "url": "https://github.blog/changelog/2026-11-25-copilot-code-review-billing-will-default-to-the-organization",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "人工智能时代的游戏艺术",
+      "summary": "现在，代码的交付速度比以往任何时候都快，您有更多的时间花在项目上，只是为了享受它的乐趣。作为开发人员，我们可以通过这个过程学到以下内容。人工智能时代的游戏艺术后文章首先出现在 GitHub 博客上。",
+      "source": "GitHub Blog",
+      "published_at": "2026-11-25T16:00:00+00:00",
+      "url": "https://github.blog/news-insights/company-news/art-of-play-in-the-age-of-ai/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "market",
+      "title": "尽管股市剧烈波动，如何平静生活",
+      "summary": "英伟达一再下跌、上涨、下跌，市场也随之下跌。但我们的专栏作家表示，长期、多元化的投资者没有必要改变他们的路线。",
+      "source": "NYT Business",
+      "published_at": "2026-11-27T22:16:28+00:00",
+      "url": "https://www.nytimes.com/2026/11/27/business/nvidia-jensen-huang-trump-markets.html",
+      "image": "https://static01.nyt.com/images/2026/11/29/business/27bizsun-strategies/27bizsun-strategies-mediumSquareAt3X.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "技术下载：黄仁勋的回归会成为动荡的人工智能市场所需要的火花吗？",
+      "summary": "由于投资者质疑人工智能繁荣的可持续性，人工智能股票近期下跌。",
+      "source": "CNBC",
+      "published_at": "2026-11-27T12:00:22+00:00",
+      "url": "https://www.cnbc.com/2026/11/27/tech-download-jensen-huang-ai-market.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "在科技股上涨以及马斯克表示将扩大特朗普账户股票捐赠之后，SpaceX 股价上涨超过 4%",
+      "summary": "埃隆·马斯克 (Elon Musk) 在 X 上表示，他每年都会向美国儿童捐赠股票，之后 SpaceX 股价周五上涨。",
+      "source": "CNBC",
+      "published_at": "2026-11-27T18:24:06+00:00",
+      "url": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "随着北京方面发出更广泛的市场支持信号，中国芯片股录得有史以来最大单日涨幅",
+      "summary": "由于高层政策制定者承诺支持市场流动性，官方媒体罕见地盘中发布消息，令投资者欢呼雀跃，中国股市大幅反弹。",
+      "source": "CNBC",
+      "published_at": "2026-11-27T10:13:44+00:00",
+      "url": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "M5 MacBook Air 刚刚获得苹果涨价以来最大折扣",
+      "summary": "如果自苹果 6 月份将价格提高 200 美元以来您一直推迟购买新款 MacBook Air，那么您很幸运。 13 英寸 M5 MacBook Air 在亚马逊和百思买有售，配备 16GB RAM 和 512GB 存储空间，黑色星期五起价为 999 美元（折扣 300 美元），这是最低的 [...]",
+      "source": "The Verge",
+      "published_at": "2026-11-28T03:30:00+00:00",
+      "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "您仍然可以获得 AirPods、Mac 和其他 Apple 设备的最佳黑色星期五优惠",
+      "summary": "黑色星期五即将进入晚上，这意味着一年中购买新 AirPods 或最新 Apple Watch 省钱的最佳时机之一即将结束。毕竟，假期储蓄可以帮助抵消今年早些时候不幸的价格上涨，当时苹果公司筹集了 [...]",
+      "source": "The Verge",
+      "published_at": "2026-11-27T23:53:19+00:00",
+      "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "索尼 1000XM4C 耳机黑色星期五特价，售价 198 美元",
+      "summary": "索尼并没有纯粹期待其耳机设计，而是回归了其流行的 WH-1000XM4 设计，并进行了一些改进，使其变得更好。 2026 年版本名为 WH-1000XM4C，听起来几乎与价格更高的 XM6 型号（目前售价 348 美元）一样好，但在黑色星期五期间，亚马逊、百思买、[…]",
+      "source": "The Verge",
+      "published_at": "2026-11-27T23:32:00+00:00",
+      "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "业主告诉英国广播公司，土耳其官员“摧毁”了亲反对派电视频道",
+      "summary": "Halk TV 总部上个月遭到突击搜查，这是针对批评政府的新闻来源的一系列镇压行动中的最新一起。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-11-28T04:13:45+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "学校被告知，留出时间让孩子们享受阅读乐趣",
+      "summary": "政府表示，新课程希望扭转识字率下降的趋势，并打击“盲目滚动”。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-11-28T02:20:49+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1vp4ndqjo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/135c/live/334e1f80-eac9-11f1-b4f7-a59fcb94e161.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "一家诊所正在重新评估患有多动症和自闭症的人 - 但批评者担心这可能会加深耻辱",
+      "summary": "虽然许多人发现多动症或自闭症的诊断是肯定的，但瑞典一家政府资助的诊所正在重新评估那些认为诊断结果不能反映他们的人。",
+      "source": "BBC World",
+      "published_at": "2026-11-28T00:05:17+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6add/live/9161e4a0-e9aa-11f1-859a-37130cd3a1d7.jpg",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
