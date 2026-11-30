@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T04:04:21Z",
+  "ai_generated": true,
+  "machine_translated": false,
+  "translation_complete": true,
+  "demo": false,
+  "items": [
+    {
+      "category": "ai",
+      "title": "马斯克称谷歌有意租用更多 SpaceX 算力",
+      "summary": "马斯克表示谷歌有意扩大算力租用，但双方尚未确认新增协议。路透社称双方已有多年云服务协议。",
+      "source": "Reuters",
+      "published_at": "2026-11-28",
+      "url": "https://www.reuters.com/business/media-telecom/musk-says-google-is-interested-renting-more-computing-capacity-spacex-2026-11-28/",
+      "image": "",
+      "is_recent": false,
+      "impact": "AI 编程工具的成本仍受算力供给影响；建议保持模型供应商可切换，不把潜在合同视为确定收入。"
+    },
+    {
+      "category": "dev",
+      "title": "GitHub 供应链攻击案例再受关注",
+      "summary": "11月28日媒体回顾此前披露的 GitHub 账户劫持及 CI 凭据窃取事件；原始事件于11月12日已有安全媒体报道，并非今日新攻击。",
+      "source": "PPC Land / The Hacker News",
+      "published_at": "2026-11-28",
+      "url": "https://ppc.land/4-837-hijacked-github-accounts-show-how-code-hosting-became-an-attack-route/",
+      "image": "",
+      "is_recent": false,
+      "impact": "插件发布工作流应限制默认令牌权限、固定第三方 Actions 版本并审查外部贡献触发的构建。"
+    },
+    {
+      "category": "market",
+      "title": "美国黑五线上消费同比增长11%",
+      "summary": "路透社援引 Adobe Analytics 数据称，美国黑五线上消费达到131亿美元，创下新高。",
+      "source": "Reuters",
+      "published_at": "2026-11-28T14:07:00Z",
+      "url": "https://www.reuters.com/business/retail-consumer/black-friday-online-shopping-rises-131-billion-us-adobe-analytics-data-shows-2026-11-28/",
+      "image": "",
+      "is_recent": false,
+      "impact": "可作为观察电商和消费科技企业收入的参考，但单日销售不能证明纳指趋势反转。"
+    },
+    {
+      "category": "world",
+      "title": "西班牙迎来全国选举",
+      "summary": "路透社报道，住房成本等议题主导选战，民调显示人民党与 Vox 联合执政存在可能；投票结果尚未确认。",
+      "source": "Reuters",
+      "published_at": "2026-11-29T00:05:00Z",
+      "url": "https://www.reuters.com/world/europe/spain-heads-polls-with-far-right-sight-power-2026-11-29/",
+      "image": "",
+      "is_recent": false,
+      "impact": "关注选后财政及欧盟政策变化，不宜将民调直接转化为科技基金交易信号。"
+    },
+    {
+      "category": "world",
+      "title": "台湾地区地方选举结果出炉",
+      "summary": "路透社报道，民进党增加执政县市数量，国民党保住台北市长席位；报道指出地方民生议题主导竞选。",
+      "source": "Reuters",
+      "published_at": "2026-11-28T00:01:00Z",
+      "url": "https://www.reuters.com/world/china/taiwan-votes-key-local-elections-china-looks-2026-11-28/",
+      "image": "",
+      "is_recent": true,
+      "impact": "地方选举结果不等于半导体产业政策立即改变，投资仍应关注企业订单和出口政策。"
+    }
+  ],
+  "count": 5,
+  "source_count": 2,
+  "timezone": "Asia/Shanghai"
+}
