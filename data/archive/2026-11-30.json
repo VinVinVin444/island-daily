@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T04:00:33Z",
+  "ai_generated": true,
+  "machine_translated": false,
+  "translation_complete": true,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "开发者建议为 Bases 视图设置增加文档链接",
+      "summary": "11月28日论坛提议为 BasesOption 增加可选 URL，使设置项能够链接插件文档；尚无官方答复。",
+      "source": "Obsidian 开发者论坛",
+      "published_at": "2026-11-28T22:08:00Z",
+      "url": "https://forum.obsidian.md/t/feature-request-let-plugin-bases-view-options-link-to-their-docs/122325",
+      "image": "",
+      "is_recent": true,
+      "impact": "自定义视图可先通过现有界面提供帮助入口，不依赖尚未实现的 API。"
+    },
+    {
+      "category": "obsidian",
+      "title": "Vault Relay Mix 开发者报告自动审核问题",
+      "summary": "维护者称 8.7.1 因疑似通过解压覆盖插件自身文件而被移出社区目录，正在寻求人工复核；未见官方裁决。",
+      "source": "Obsidian 开发者论坛",
+      "published_at": "2026-11-28T21:15:00Z",
+      "url": "https://forum.obsidian.md/t/vault-relay-mix-8-7-1-help-with-an-automated-review-error/122321",
+      "image": "",
+      "is_recent": true,
+      "impact": "导入 ZIP 的插件应限制解压目标，避免写入插件安装目录，并保留可复现审核证据。"
+    },
+    {
+      "category": "world",
+      "title": "中国11月制造业 PMI 为49.4",
+      "summary": "路透社援引官方调查，制造业 PMI 从49.3升至49.4，仍低于50。",
+      "source": "Reuters",
+      "published_at": "2026-11-30T01:38:00Z",
+      "url": "https://finance.yahoo.com/economy/articles/chinas-factory-activity-remains-contraction-013810151.html",
+      "image": "",
+      "is_recent": false,
+      "impact": "宏观需求仍偏弱，不能仅凭政策反弹判断行业基金趋势反转。"
+    },
+    {
+      "category": "market",
+      "title": "美元指数接近20个月高位",
+      "summary": "路透社报道亚洲早盘美元指数约104.08，市场关注美国利率预期及本周就业数据。",
+      "source": "Reuters",
+      "published_at": "2026-11-30T01:44:00Z",
+      "url": "https://www.reuters.com/world/africa/dollar-hovers-near-20-month-high-ai-rally-hawkish-fed-bets-2026-11-30/",
+      "image": "",
+      "is_recent": false,
+      "impact": "纳指QDII需同时观察美元兑人民币汇率和股票估值，美元指数并不等于美元兑人民币。"
+    },
+    {
+      "category": "digital",
+      "title": "技嘉回应受限 AI 服务器流向问题",
+      "summary": "技嘉称据报出现在上海的设备可追溯至马来西亚客户，尚不清楚设备如何抵达上海。",
+      "source": "Reuters",
+      "published_at": "2026-11-30T00:32:00Z",
+      "url": "https://www.reuters.com/world/asia-pacific/taiwans-gigabyte-says-it-did-not-introduce-alice-huang-nvidia-ceo-2026-11-30/",
+      "image": "",
+      "is_recent": false,
+      "impact": "关注企业级 GPU 供应合规风险，不将其直接推导为消费显卡涨价。"
+    },
+    {
+      "category": "market",
+      "title": "日本央行前官员预计12月可能加息",
+      "summary": "前官员前田荣治接受路透社采访，预计日本央行可能在12月加息，明年利率或达2.25%；并非正式决议。",
+      "source": "Reuters",
+      "published_at": "2026-11-29T22:04:00Z",
+      "url": "https://www.reuters.com/business/boj-likely-raise-rates-december-may-reach-225-next-year-maeda-says-2026-11-29/",
+      "image": "",
+      "is_recent": false,
+      "impact": "关注日元融资成本变化对全球风险资产的影响，不把预测当作已落地政策。"
+    }
+  ],
+  "count": 6,
+  "source_count": 2,
+  "timezone": "Asia/Shanghai"
+}
