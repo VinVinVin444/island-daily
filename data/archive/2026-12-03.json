@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T03:59:16Z",
+  "ai_generated": true,
+  "machine_translated": false,
+  "translation_complete": true,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.0 移动端推出原生界面抢先体验版",
+      "summary": "iOS 和 Android 12 以上手机采用原生菜单、按钮等控件，默认开启且可关闭；新增格式键盘、Markdown Gamepad、扫描绘图和 Android 快速捕获。",
+      "source": "Obsidian 官方",
+      "published_at": "2026-12-02",
+      "image": "",
+      "url": "https://obsidian.md/changelog/2026-12-02-mobile-v1.16.0/",
+      "is_recent": false,
+      "impact": "插件应测试原生界面开关两种状态，尤其是菜单、侧栏按钮、触摸交互与日记入口。"
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.0 桌面抢先体验版更新 Bases 与 CLI",
+      "summary": "Bases 区分指向不同标题或块的链接；CLI 改进搜索和内容参数；修复插件保存后修改丢失的罕见问题。",
+      "source": "Obsidian 官方",
+      "published_at": "2026-12-02",
+      "image": "",
+      "url": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
+      "is_recent": false,
+      "impact": "为档案和日记插件增加链接分组及连续写入回归测试，暂不提高最低兼容版本。"
+    },
+    {
+      "category": "obsidian",
+      "title": "社区建议开放原生文件菜单 API",
+      "summary": "开发者指出自定义视图无法完整复用内置文件菜单，原生移动菜单打开后无法按原方式调整；尚无官方采纳确认。",
+      "source": "Obsidian 开发者论坛",
+      "published_at": "2026-12-01T21:25:00Z",
+      "image": "",
+      "url": "https://forum.obsidian.md/t/feature-request-let-plugins-show-the-file-context-menu/122443",
+      "is_recent": true,
+      "impact": "自定义卡片和文件列表应在菜单显示前完成组装，避免依赖私有 DOM。"
+    },
+    {
+      "category": "obsidian",
+      "title": "社区建议开放内置图片查看器 API",
+      "summary": "开发者建议插件能调用内置图片查看器，复用缩放和滑动等功能；尚非官方承诺。",
+      "source": "Obsidian 开发者论坛",
+      "published_at": "2026-12-01T16:28:00Z",
+      "image": "",
+      "url": "https://forum.obsidian.md/t/feature-request-let-plugins-open-the-image-viewer/122425",
+      "is_recent": true,
+      "impact": "生活档案图片模块可保留独立查看器接口，未来若有公开 API 再接入。"
+    },
+    {
+      "category": "obsidian",
+      "title": "macOS 空目录删除问题出现新社区复测",
+      "summary": "12月2日社区回复称 1.14.5 也能复现错误，可能并非 1.15.1 新引入；官方尚未确认修复。",
+      "source": "Obsidian 开发者论坛",
+      "published_at": "2026-12-02T09:48:00Z",
+      "image": "",
+      "url": "https://forum.obsidian.md/t/filesystemadapter-rmdir-path-false-fails-for-empty-directories-on-macos-in-1-15-1/122145/3",
+      "is_recent": false,
+      "impact": "不要直接以递归删除替代非递归删除；应测试空目录、非空目录及回收站行为。"
+    },
+    {
+      "category": "ai",
+      "title": "Google 推出 Gemini 4 Live 语音模型",
+      "summary": "媒体报道新语音模型提升响应速度，并提供主动视频观察选项。",
+      "source": "The Verge",
+      "published_at": "2026-12-02",
+      "image": "",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "is_recent": false,
+      "impact": "语音记录工具可研究低延迟交互，但持续摄像头分析需明确用户授权。"
+    },
+    {
+      "category": "ai",
+      "title": "Salesforce 与 OpenAI 公布 ChatGPTforce",
+      "summary": "Salesforce 官方宣布通过 MCP、Skills 和 dots 将客户数据及业务操作接入 ChatGPT，沿用权限与审批机制。",
+      "source": "Salesforce 官方",
+      "published_at": "2026-12-02",
+      "image": "",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "is_recent": false,
+      "impact": "Agent 管理工具可参考持续任务、权限和业务上下文分离的设计。"
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI 与 SpaceX 达成编程模型接入协议",
+      "summary": "路透社报道 OpenAI 撤回停止向原 Cursor 平台提供模型的计划，新协议扩大模型接入并加强使用保障。",
+      "source": "Reuters",
+      "published_at": "2026-12-03",
+      "image": "",
+      "url": "https://www.reuters.com/business/media-telecom/openai-spacex-reach-deal-bring-openai-models-grok-build-2026-12-03/",
+      "is_recent": false,
+      "impact": "编程工具的模型供应协议可能变化，宜保持多供应商适配。"
+    },
+    {
+      "category": "dev",
+      "title": "GitHub AI 用量 API 新增分模型 Token 统计",
+      "summary": "用户、组织和企业用量接口新增六类原始 Token 计数，通常从12月1日开始记录。",
+      "source": "GitHub 官方",
+      "published_at": "2026-12-02",
+      "image": "",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api/",
+      "is_recent": false,
+      "impact": "可为 Agent 工具建立输入、输出和缓存用量仪表板；这不代表 Codex 额度变化。"
+    },
+    {
+      "category": "dev",
+      "title": "GitHub 账单用量 API 将限制为最近24个月",
+      "summary": "2027年1月1日起相关 REST API 仅返回最近24个月数据。",
+      "source": "GitHub 官方",
+      "published_at": "2026-12-02",
+      "image": "",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months/",
+      "is_recent": false,
+      "impact": "需要长期成本分析的工具应定期导出历史账单。"
+    },
+    {
+      "category": "market",
+      "title": "美股涨跌互现，纳指下跌0.45%",
+      "summary": "12月2日收盘纳指跌0.45%，标普500跌0.04%，道指涨0.63%，英伟达拖累纳指。",
+      "source": "Reuters",
+      "published_at": "2026-12-02",
+      "image": "",
+      "url": "https://www.reuters.com/business/nasdaq-futures-slip-ai-rebound-loses-momentum-2026-12-02/",
+      "is_recent": false,
+      "impact": "科技反弹并非单边上涨，场外基金应关注后续趋势和赎回成本。"
+    },
+    {
+      "category": "market",
+      "title": "腾讯阿里字节据报考虑转移部分算力预算至国产芯片",
+      "summary": "路透社援引消息人士称，三家公司考虑调整2027年采购预算；方案尚未最终确定，国产芯片产能仍有约束。",
+      "source": "Reuters",
+      "published_at": "2026-12-02",
+      "image": "",
+      "url": "https://www.reuters.com/business/retail-consumer/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-2026-12-02/",
+      "is_recent": false,
+      "impact": "国产半导体需求可能受益，但须观察实际订单和交付能力，不能直接推导基金涨幅。"
+    },
+    {
+      "category": "digital",
+      "title": "Android 十二月功能更新涉及分享和视频编辑",
+      "summary": "媒体报道 Google 推出七项功能，包括近距离分享、Google Photos AI 视频编辑及 Android Auto Gemini 功能。",
+      "source": "Moneycontrol",
+      "published_at": "2026-12-02",
+      "image": "",
+      "url": "https://www.moneycontrol.com/technology/google-announces-december-android-drop-with-7-new-features-brings-tap-to-share-and-video-maker-article-14094099.html",
+      "is_recent": false,
+      "impact": "移动记录应用可参考分享导入与视频整理体验，不必自行实现全部系统能力。"
+    },
+    {
+      "category": "world",
+      "title": "中国竞技体育改革提出淡化唯金牌导向",
+      "summary": "路透社报道改革方案提出扩大人才培养参与主体、改善青训和监管，目标到2029年建立更可持续体系。",
+      "source": "Reuters",
+      "published_at": "2026-12-02",
+      "image": "",
+      "url": "https://www.reuters.com/sports/china-vows-end-gold-medal-supremacy-elite-sports-reform-plan-2026-12-02/",
+      "is_recent": false,
+      "impact": "对习惯和技能记录产品的启发是关注持续参与及过程指标，而非只奖励最终排名。"
+    }
+  ],
+  "count": 14,
+  "source_count": 7,
+  "timezone": "Asia/Shanghai"
+}
