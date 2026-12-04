@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T03:57:09Z",
+  "ai_generated": true,
+  "machine_translated": false,
+  "translation_complete": true,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "官方路线图列出通知 API 等计划项目",
+      "summary": "12月3日21:54 UTC 的本站自动观察记录显示列表变化；官方页面确认 Notifications API、Apple Watch 快速捕获和隐藏 Markdown 语法均为 Planned，并非发布公告。",
+      "source": "Obsidian 官方路线图",
+      "published_at": "2026-12-03T21:54:19.572416+00:00",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": false,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。",
+      "date_kind": "observed"
+    },
+    {
+      "category": "obsidian",
+      "title": "Tasks by Obdoist 发布任务管理插件",
+      "summary": "开发者在12月3日论坛介绍基于 Markdown 的任务、看板、日历、甘特图、习惯记录及默认关闭的本地 MCP 服务；属于社区发布。",
+      "source": "Obsidian 开发者论坛",
+      "published_at": "2026-12-03",
+      "url": "https://forum.obsidian.md/t/tasks-by-obdoist-todoist-style-views-over-your-plain-markdown-tasks/122502",
+      "image": "",
+      "is_recent": false,
+      "impact": "岛程和日记模块可参考任务与习惯共享数据的设计；其源码许可并非 OSI 开源，不宜直接复制。"
+    },
+    {
+      "category": "ai",
+      "title": "Ai2 发布 Molmo 3 视觉语言模型",
+      "summary": "发布4B和8B模型、训练数据及代码，支持空间定位、分割和深度相关理解。",
+      "source": "Ai2 / Hugging Face",
+      "published_at": "2026-12-03T15:55:32+00:00",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "image": "",
+      "is_recent": false,
+      "impact": "可测试4B量化版本用于分镜资产空间关系检查，但尚未验证本地显存需求。"
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI 介绍模型对齐评估方法",
+      "summary": "官方文章介绍静态评估、训练及部署监控、对抗性审计三类方法。",
+      "source": "OpenAI",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "image": "",
+      "is_recent": false,
+      "impact": "Agent Studio 可将固定测试集与运行时权限审计分开，避免仅凭一次测试判断代理安全。"
+    },
+    {
+      "category": "dev",
+      "title": "GitHub 开放 SHA-256 仓库公开预览",
+      "summary": "新仓库可选择 SHA-256 哈希算法，功能处于公开预览。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-03T17:11:20+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
+      "image": "",
+      "is_recent": false,
+      "impact": "插件构建验证脚本应避免假定 Git 对象哈希永远是40字符，现有仓库无需立即迁移。"
+    },
+    {
+      "category": "dev",
+      "title": "Copilot 新增17个 MCP 服务连接器",
+      "summary": "GitHub 宣布 Azure DevOps、Trello、Cypress 等连接器进入公开预览。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-03T20:05:47+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
+      "image": "",
+      "is_recent": false,
+      "impact": "Agent Studio 可参考按服务授权的连接器目录，尤其是测试工具与任务管理集成。"
+    },
+    {
+      "category": "market",
+      "title": "美股收盘分化，纳指上涨0.34%",
+      "summary": "12月3日美股收盘，标普500上涨0.06%，纳指上涨0.34%，道指下跌0.20%；英伟达在CEO参议院听证后下跌。",
+      "source": "Reuters",
+      "published_at": "2026-12-03",
+      "url": "https://www.reuters.com/business/wall-st-futures-fall-investors-await-huangs-senate-hearing-2026-12-03/",
+      "image": "",
+      "is_recent": false,
+      "impact": "海外科技股并未一致上涨，观察国内半导体和机器人各自成交量，不将纳指小涨视为确定买点。"
+    },
+    {
+      "category": "digital",
+      "title": "Android 十二月更新修复85项漏洞",
+      "summary": "安全媒体12月3日报道 Android 17 QPR2 修复85项漏洞，并改善安全和隐私功能。",
+      "source": "SecurityWeek",
+      "published_at": "2026-12-03T10:32:00Z",
+      "url": "https://www.securityweek.com/androids-december-2026-updates-patch-vulnerabilities-improve-protections/",
+      "image": "",
+      "is_recent": false,
+      "impact": "移动端插件测试应记录系统补丁版本，并区分系统权限变化与 Obsidian 自身界面回归。"
+    },
+    {
+      "category": "world",
+      "title": "美国科技企业支持加速后量子密码迁移",
+      "summary": "美联社12月3日报道八家科技企业支持美国政府更新密码标准的指导；相关机构称近期AI进展尚未造成即时广泛威胁。",
+      "source": "AP / ABC News",
+      "published_at": "2026-12-03",
+      "url": "https://abcnews.com/Technology/wireStory/tech-companies-back-us-call-upgrade-encryption-systems-138627025",
+      "image": "",
+      "is_recent": false,
+      "impact": "插件授权及云同步应保留密码算法升级能力；公开晨报的前端轻量密钥不能视为保密机制。"
+    }
+  ],
+  "count": 9,
+  "source_count": 8,
+  "timezone": "Asia/Shanghai"
+}
