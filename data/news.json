@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-05",
-  "generated_at": "2026-12-05T03:57:01.170007+00:00",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T03:35:49.485317+00:00",
   "ai_generated": false,
   "machine_translated": true,
   "translation_complete": false,
@@ -29,7 +29,7 @@
     {
       "category": "obsidian",
       "title": "Obsidian 2026 年 10 月",
-      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，新的……",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，我们就......",
       "source": "Obsidian 官方博客",
       "published_at": "2026-10-01T00:00:00+00:00",
       "url": "https://obsidian.md/blog/2026-obsidian-october/",
@@ -84,23 +84,33 @@
     },
     {
       "category": "ai",
+      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+      "summary": "OpenAI 和 Anthropic 报告了一些在线使用的密码学的弱点，并支持更快地采用 NIST 的后量子标准，这些标准不受影响。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
       "title": "扩大加州公务员的人工智能使用范围",
       "summary": "符合条件的加利福尼亚州和地方机构可以获得 ChatGPT Enterprise，每个用户无需支付月平台费，并且使用费可享受 50% 的折扣。了解如何索取报价。",
       "source": "OpenAI 官方",
       "published_at": "2026-12-04T16:00:00+00:00",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "image": "",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "ai",
-      "title": "Ash：专为边缘构建的领先物理 AI 模型",
-      "summary": "",
-      "source": "Hugging Face",
-      "published_at": "2026-12-04T15:30:06+00:00",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "title": "对前沿情报的需求",
+      "summary": "OpenAI 经济研究研究了前沿推理模型的商业使用如何增长以及不同角色和能力的使用情况如何变化。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "image": "",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "ai",
@@ -113,16 +123,6 @@
       "is_recent": true
     },
     {
-      "category": "ai",
-      "title": "Intuit 和 OpenAI 构建 NightFalcon 以保护复杂的工作流程",
-      "summary": "NightFalcon 将 Intuit 的业务环境与 OpenAI 的网络功能相结合，以自动进行调查并指导修复。",
-      "source": "OpenAI 官方",
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "image": "",
-      "is_recent": true
-    },
-    {
       "category": "dev",
       "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
       "summary": "此变更日志重点介绍了 2026 年 11 月发布的 VS Code v1.145、v1.146、v1.147 和 v1.148 的关键更新。VS Code 2026 年 11 月版本中的 GitHub Copilot 帖子首先出现在 GitHub 博客 上。",
@@ -130,17 +130,17 @@
       "published_at": "2026-12-04T20:53:47+00:00",
       "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
       "image": "",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "dev",
       "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
-      "summary": "CodeQL 是 GitHub 代码扫描背后的静态分析引擎，它可以查找并修复代码中的安全问题。我们最近发布了 CodeQL 2.27.5 和 2.27.6。 CodeQL 2.27.5 带来了检测…CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK 首先出现在 GitHub 博客上。",
+      "summary": "CodeQL 是 GitHub 代码扫描背后的静态分析引擎，它可以查找并修复代码中的安全问题。我们最近发布了 CodeQL 2.27.5 和 2.27.6。 CodeQL 2.27.5 带来了检测……CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK，该帖子首先出现在 GitHub 博客上。",
       "source": "GitHub Changelog",
       "published_at": "2026-12-04T09:57:29+00:00",
       "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
       "image": "",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "dev",
@@ -150,106 +150,106 @@
       "published_at": "2026-12-04T22:38:42+00:00",
       "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
       "image": "",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "market",
-      "title": "由于持续的人工智能担忧，英伟达股价暴跌，美国市场下滑",
-      "summary": "科技和人工智能领域的几个关键问题给投资者带来压力，压低了主要人工智能股票和更广泛的美国市场。",
-      "source": "BBC Business",
-      "published_at": "2026-12-04T21:14:42+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
-      "is_recent": false
-    },
-    {
-      "category": "market",
-      "title": "你应该购买英伟达股票吗？其他股票提供更稳定的回报。",
-      "summary": "我们的专栏作家表示，像英伟达这样的“成长型”公司的吸引力已经减弱，而像宝洁公司这样的 Steady Eddy “价值型”股票却一直在上涨。",
-      "source": "NYT Business",
-      "published_at": "2026-12-04T21:12:39+00:00",
-      "url": "https://www.nytimes.com/2026/12/04/business/tech-stocks-nvidia-proctor-gamble.html",
-      "image": "https://static01.nyt.com/images/2026/12/06/business/06strategies-illo/06strategies-illo-mediumSquareAt3X.jpg",
-      "is_recent": false
-    },
-    {
-      "category": "market",
-      "title": "今日股市：科技行业担忧导致股市下跌",
-      "summary": "市场受到英伟达和其他科技公司的拖累，投资者也因劳动力市场数据弱于预期而感到不安。",
-      "source": "NYT Business",
-      "published_at": "2026-12-04T21:05:12+00:00",
-      "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
+      "title": "网络安全股飙升，英伟达下跌，Salesforce 未能给人留下深刻印象",
+      "summary": "网络安全股持续上涨，英伟达 (Nvidia) 遭受另一轮打击，而 Salesforce 则表现不佳。",
+      "source": "CNBC",
+      "published_at": "2026-12-05T19:16:29+00:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
       "image": "",
       "is_recent": false
     },
     {
       "category": "market",
-      "title": "华尔街将推出通宵股票交易",
-      "summary": "美国五家证券交易所将于本周日开始全天候交易，其中包括以科技股为主的纳斯达克指数。",
-      "source": "BBC Business",
-      "published_at": "2026-12-04T13:26:00+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8123/live/5ebcbde0-efdb-11f1-a14b-41252eb5a417.jpg",
+      "title": "美国职棒大联盟又是一次痛苦的停工。这次华尔街是一个玩家。",
+      "summary": "团队所有者有不同的激励措施。",
+      "source": "NYT Business",
+      "published_at": "2026-12-05T23:49:32+00:00",
+      "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+      "image": "https://static01.nyt.com/images/2026/12/05/multimedia/05DB-MLB-bjqw/05DB-MLB-bjqw-mediumSquareAt3X.jpg",
       "is_recent": false
     },
     {
-      "category": "digital",
-      "title": "台积电亚利桑那州第五家芯片制造厂破土动工",
-      "summary": "据 CNBC 和美联社报道，台积电 (TSMC) 周五在亚利桑那州的第五家芯片制造工厂破土动工。美国总统唐纳德·特朗普 (Donald Trump) 与苹果前首席执行官蒂姆·库克 (Tim Cook)、AMD 首席执行官苏姿丰 (Lisa Su)、博通 (Broadcom) 首席执行官 Hock Tan 和高通 (Qualcomm) 首席执行官克里斯蒂亚诺·阿蒙 (Cristiano Amon) 等主要科技领袖一起出席了在凤凰城举行的奠基仪式。这 […]",
-      "source": "The Verge",
-      "published_at": "2026-12-04T22:57:28+00:00",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+      "category": "market",
+      "title": "黄仁勋在华盛顿的惨败让开源人工智能开发者感到紧张",
+      "summary": "Nvidia 的 Jensen Huang 一直是开源人工智能的拥护者。他的丑闻引起了社会对这项技术未来的担忧。",
+      "source": "CNBC",
+      "published_at": "2026-12-05T12:00:01+00:00",
+      "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "人工智能正在改变劳动力市场——即使它不会扼杀就业机会",
+      "summary": "人工智能并未导致美国大量失业，但数据显示它正在改变招聘、求职以及员工打发时间的方式。",
+      "source": "CNBC",
+      "published_at": "2026-12-05T13:00:01+00:00",
+      "url": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
       "image": "",
       "is_recent": false
     },
     {
       "category": "digital",
-      "title": "黄仁勋在华盛顿一周最大的爆料",
-      "summary": "英伟达老板在公开和非公开听证会上接受了立法者长达数小时的质询。",
+      "title": "成功、失败和隐藏的瑰宝——成就 2026 年的游戏",
+      "summary": "这些是引起我们注意的游戏，以及它们告诉我们有关更广泛的视频游戏行业的信息。",
       "source": "BBC Technology",
-      "published_at": "2026-12-05T02:08:26+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c87/live/b8397c30-ef60-11f1-86a9-4990d1e92fdd.jpg",
+      "published_at": "2026-12-06T00:37:46+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a84f/live/d9165b10-ee63-11f1-aca5-a54ec43fd11f.jpg",
       "is_recent": false
     },
     {
       "category": "digital",
-      "title": "Sonos 将 iPhone 主屏幕小部件添加到其 iOS 应用程序中",
-      "summary": "在 8 月份增加了对 iOS 实时活动的支持后，本周早些时候 Sonos iPhone 应用程序的更新引入了三个主屏幕小部件，无需完全打开应用程序即可快速访问播放控件和收藏夹。最近播放的小部件只需轻按一下即可开始播放您最近喜欢的音乐，而 Sonos [...]",
+      "title": "布鲁克林艺术空间在举办 Palantir 假日派对后面临强烈反对",
+      "summary": "Pioneer Works 是布鲁克林雷德胡克的一家非营利性艺术场所，在举办 Palantir 假日派对后面临强烈反对，并被迫道歉。数十位艺术家，包括 DJ Haram 等居民，都公开反对 Pioneer Works。它被迫取消了 Press Play 文学艺术节，并安排了一名保安 […]",
       "source": "The Verge",
-      "published_at": "2026-12-04T16:00:12+00:00",
-      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+      "published_at": "2026-12-05T22:46:47+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "与奥德赛首席执行官奥利弗·卡梅伦一起训练你的机器人",
+      "summary": "今天我们有一个有趣的 Decoder 节目 - 我们在 AWS re:Invent 会议上与 Oliver Cameron 进行了现场录音。他是 Odyssey 的首席执行官，这是一家人工智能公司，该公司构建了所谓的世界模型，可以控制现实世界中的机器人和其他机械设备。奥利弗花了数年时间研究自动驾驶 [...]",
+      "source": "The Verge",
+      "published_at": "2026-12-05T15:00:00+00:00",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
       "image": "",
       "is_recent": false
     },
     {
       "category": "world",
-      "title": "英伟达首席执行官在国会接受质询后第二天，特朗普为黄仁勋辩护",
-      "summary": "美国总统称芯片是“世界上最强大的武器”，并表示必须保护黄。",
-      "source": "BBC World",
-      "published_at": "2026-12-05T02:34:15+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "is_recent": false
-    },
-    {
-      "category": "world",
-      "title": "美国为何关注电视牌照费？",
-      "summary": "随着有关 BBC 未来资金的争论愈演愈烈，英国政府正在考虑如何彻底改革该费用。",
+      "title": "屏幕时代提高孩子口语能力的战斗",
+      "summary": "政府表示，口语能力应该成为英语学校每节课的基础。",
       "source": "BBC Top Stories",
-      "published_at": "2026-12-04T21:30:51+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/cme87w1wwly0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc02/live/60e4f8a0-f029-11f1-99a1-253766e7ad8b.jpg",
+      "published_at": "2026-12-06T01:28:11+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck987pe8y623o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7118/live/ac5eed40-efd9-11f1-a14b-41252eb5a417.jpg",
       "is_recent": false
     },
     {
       "category": "world",
-      "title": "前特朗普顾问约翰博尔顿因处理机密材料不当而入狱",
-      "summary": "特朗普前国家安全顾问因分享包括高层简报和与家人会面的日记而被判处六个月监禁。",
-      "source": "BBC World",
-      "published_at": "2026-12-05T03:48:08+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
+      "title": "特鲁姆普将在英国决赛中迎战世界冠军吴",
+      "summary": "周日，前世界排名第一的贾德·特鲁姆普将在约克巴比肯中心与中国卫冕世界冠军吴宜泽进行一场激动人心的英国锦标赛决赛。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-05T23:43:37+00:00",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b7e/live/55c9af50-f0d4-11f1-9105-71ad8febac3b.png",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "继伯纳姆反弹之后，本周是政府的第一次动摇吗？",
+      "summary": "劳拉·库恩斯伯格 (Laura Kuenssberg) 写道，在罗斯班克油田的决定被推迟后，一些人想知道伯纳姆是否有兴趣接受艰难的事情。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-05T13:30:12+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed1a/live/900c6470-f005-11f1-99b6-a35a62fa4264.jpg",
       "is_recent": false
     }
   ],
