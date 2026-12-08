@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T03:53:04.831353+00:00",
+  "ai_generated": false,
+  "machine_translated": true,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.0 移动版（抢先体验）",
+      "summary": "包括 Obsidian Desktop v1.16.0 之前的所有新功能和错误修复。此更新引入了本机移动界面、格式化键盘和 Markdown 游戏手柄、内置扫描和绘图以及对 iPhone Duo 的支持。 iOS 和 Android 12+ 手机上的本机界面 Obsidian 现在使用本机按钮、菜单、警报、工作表、通知和搜索字段，整个应用程序的启动速度更快，过渡更流畅。原生界面...",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-02-mobile-v1.16.0/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.0 桌面版（抢先体验）",
+      "summary": "此更新引入了带有格式设置的日期和时间选择器、新笔记的默认模板、标签重命名和更快的启动。日期选择器和格式设置 日期和时间属性现在有一个遵循您的主题的日历和时间选择器。以您选择的格式输入日期，或从日历和时间列表中选择。在“设置”→“常规”中选择“日期格式”、“一周的第一天”、“24 小时时间”和“数字”。日期按照您的...",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 2026 年 10 月",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，我们就......",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian插件的未来",
+      "summary": "今天，我们很高兴推出Obsidian社区，这是Obsidian插件和主题的新目录和开发人员仪表板。自 2020 年 Obsidian API 发布以来，我们出色的社区已经创建了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿！我们的目标是让任何人都能轻松、安全地构建、分发、发现和使用插件和主题。今天的发布会是……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "魔法日历 v2",
+      "summary": "大家好！三年前，我发布了 MagicCalendar（Obsidian论坛·Reddit），这是一个插件，可以检测笔记中以自然语言编写的日历事件，并内嵌实时日历。从那时起，我努力寻找时间来维护它，最终它崩溃了：不推荐使用的依赖项、错误和与我自己的应用程序注册（用户上限为 100 个）相关的 Google 身份验证流程。在收到一些人们询问的 DM 后……",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-12-06T16:54:27+00:00",
+      "url": "https://forum.obsidian.md/t/magiccalendar-v2/122603",
+      "image": "",
+      "author": "ThisIsLorenzo",
+      "is_recent": false
+    },
+    {
+      "category": "obsidian",
+      "title": "1.15.1",
+      "summary": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-11-12T15:43:18+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Apple Watch Quick Capture、Hide Markdown syntax、Notifications API。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-12-03T21:54:19.572416+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": true,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。"
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+      "summary": "OpenAI 和 Anthropic 报告了一些在线使用的密码学的弱点，并支持更快地采用 NIST 的后量子标准，这些标准不受影响。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "对前沿情报的需求",
+      "summary": "OpenAI 经济研究研究了前沿推理模型的商业使用如何增长以及不同角色和能力的使用情况如何变化。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "扩大加州公务员的人工智能使用范围",
+      "summary": "符合条件的加利福尼亚州和地方机构可以获得 ChatGPT Enterprise，每位用户无需支付月平台费，并且使用费可享受 50% 的折扣。了解如何索取报价。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "Sierra 在 2 天内完成了 Codex 3 个月的工作",
+      "summary": "Sierra 使用 Codex 构建和扩展内部 AI 平台，帮助员工找到答案、准备会议、发布代码等。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
+      "summary": "此变更日志重点介绍了 2026 年 11 月发布的 VS Code v1.145、v1.146、v1.147 和 v1.148 的关键更新。VS Code 2026 年 11 月版本中的 GitHub Copilot 帖子首先出现在 GitHub 博客 上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-04T20:53:47+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
+      "summary": "CodeQL 是 GitHub 代码扫描背后的静态分析引擎，它可以查找并修复代码中的安全问题。我们最近发布了 CodeQL 2.27.5 和 2.27.6。 CodeQL 2.27.5 带来了检测…CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK 首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-04T09:57:29+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "Copilot 使用指标 API 添加了用户拉取请求活动",
+      "summary": "Copilot 使用指标 API 中的用户级 1 天和 28 天报告现在包括企业和组织的拉取请求活动。每个用户行都包含一个 pull_requests 对象，显示如何... Copilot 使用指标 API 添加用户拉取请求活动的帖子首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-04T22:38:42+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "market",
+      "title": "新的每日 23 小时华尔街股票交易在亚洲启动",
+      "summary": "现在，亚洲主要金融中心的投资者可以更轻松地在工作日内交易美国股票。",
+      "source": "BBC Business",
+      "published_at": "2026-12-07T03:47:59+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "马斯克表示 SpaceX 的股票可能会在一周内到达特朗普账户",
+      "summary": "SpaceX 首席执行官埃隆·马斯克周日表示，SpaceX 可能会在一周内开始向特朗普账户分配股票。",
+      "source": "CNBC",
+      "published_at": "2026-12-07T02:20:00+00:00",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "华尔街最大的股票市场推出全天候交易",
+      "summary": "纽约证券交易所和纳斯达克将使投资者能够每周 5 天、每天 23 小时进行交易，这对交易场所的运作方式来说是一个重大转变。",
+      "source": "NYT Business",
+      "published_at": "2026-12-06T10:00:56+00:00",
+      "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
+      "image": "https://static01.nyt.com/images/2026/12/06/multimedia/06biz-overnight-trading-zhtp/06biz-overnight-trading-zhtp-mediumSquareAt3X.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "美国证券交易所开始23/5交易，离连续股票市场越来越近",
+      "summary": "纳斯达克和纽约证券交易所 Arca 周日晚上 9 点开始 23/5 交易。随着流动性竞争的加剧，增加了隔夜交易时段。",
+      "source": "CNBC",
+      "published_at": "2026-12-06T14:19:33+00:00",
+      "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "印度的芯片制造雄心正在起飞，但真正的挑战还在后面",
+      "summary": "专家表示，尽管有政府的推动，但赶上台湾或韩国仍需要时间。",
+      "source": "BBC Technology",
+      "published_at": "2026-12-07T00:28:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d4f3/live/9cb14f40-ef3f-11f1-8877-c55f6d31b950.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "Framework 的 Laptop 12 仍然有缺陷，但使用 Linux 更有趣",
+      "summary": "从模块化端口到易于维修和升级，使用 Framework 笔记本电脑总是感觉有点特别。但你感受到的那种授权感可以被 Windows 11 稍微抵消。Windows 很好，对于某些应用程序和游戏来说仍然是必需的，但它不浪费时间向你强行推销 Microsoft 服务，[…]",
+      "source": "The Verge",
+      "published_at": "2026-12-06T14:00:00+00:00",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "苹果可以为人工智能代理建立一个应用商店",
+      "summary": "我们知道苹果正在竞相将 Siri 转变为完全代理的人工智能聊天机器人，并正在努力将其与第三方服务集成。有人猜测这些第三方扩展可能会在 App Store 中拥有自己的部分。但彭博社马克·古尔曼的最新消息表明，该公司可能会走得更远，本质上是捆绑[…]",
+      "source": "The Verge",
+      "published_at": "2026-12-06T19:11:59+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "艾森科特表示他已准备好组建以色列政府",
+      "summary": "他的声明使他距离取代本杰明·内塔尼亚胡进入少数派政府又近了一步。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-07T01:32:32+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "观看：艾森科特成为以色列下一任总理还面临哪些障碍？",
+      "summary": "加迪·艾森科特告诉以色列总统艾萨克·赫尔佐格，他已准备好组建政府。 BBC 的乔恩·唐尼森 (Jon Donnison) 解释了仍然存在的障碍。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-06T22:51:59+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9649/live/70320160-f1c6-11f1-a094-5fdc692f3e33.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "世界卫生组织总干事警告刚果民主共和国的暴力事件正在加剧埃博拉疫情",
+      "summary": "世界卫生组织总干事表示，武装冲突正在使埃博拉疫情爆发中心的应对工作“脱轨”。",
+      "source": "BBC World",
+      "published_at": "2026-12-06T14:08:35+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f86/live/d6036060-f171-11f1-99a1-253766e7ad8b.jpg",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
