@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:56:36.855945+00:00",
+  "ai_generated": false,
+  "machine_translated": true,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.0 移动版（抢先体验）",
+      "summary": "包括 Obsidian Desktop v1.16.0 之前的所有新功能和错误修复。此更新引入了本机移动界面、格式化键盘和 Markdown 游戏手柄、内置扫描和绘图以及对 iPhone Duo 的支持。 iOS 和 Android 12+ 手机上的本机界面 Obsidian 现在使用本机按钮、菜单、警报、工作表、通知和搜索字段，整个应用程序的启动速度更快，过渡更流畅。原生界面...",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-02-mobile-v1.16.0/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.0 桌面版（抢先体验）",
+      "summary": "此更新引入了带有格式设置的日期和时间选择器、新笔记的默认模板、标签重命名和更快的启动。日期选择器和格式设置 日期和时间属性现在有一个遵循您的主题的日历和时间选择器。以您选择的格式输入日期，或从日历和时间列表中选择。在“设置”→“常规”中选择“日期格式”、“一周的第一天”、“24 小时时间”和“数字”。日期按照您的...",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-02-desktop-v1.16.0/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 2026 年 10 月",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，我们就......",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian插件的未来",
+      "summary": "今天，我们很高兴推出Obsidian社区，这是Obsidian插件和主题的新目录和开发人员仪表板。自 2020 年 Obsidian API 发布以来，我们出色的社区已经创建了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿！我们的目标是让任何人都能轻松、安全地构建、分发、发现和使用插件和主题。今天的发布会是……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Android：向社区插件公开手写笔侧按钮事件（S Pen，包括中键按下）",
+      "summary": "使用案例或问题 Android 上的 Obsidian 无法可靠地将三星 S Pen 侧边按钮状态公开给社区插件，特别是当笔触摸屏幕时。这会妨碍自然的笔工作流程，例如在手写时按住 S Pen 按钮暂时擦除，然后松开继续书写。理想情况下，用户应该能够在任何时候按下或释放侧面按钮，包括在笔画中间。...",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-12-07T09:29:28+00:00",
+      "url": "https://forum.obsidian.md/t/android-expose-stylus-side-button-events-to-community-plugins-s-pen-including-mid-stroke-presses/122610",
+      "image": "",
+      "author": "janlewski",
+      "is_recent": false
+    },
+    {
+      "category": "obsidian",
+      "title": "1.15.1",
+      "summary": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-11-12T15:43:18+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Apple Watch Quick Capture、Hide Markdown syntax、Notifications API。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-12-03T21:54:19.572416+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": true,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。"
+    },
+    {
+      "category": "ai",
+      "title": "集线器上的后量子 SSH",
+      "summary": "",
+      "source": "Hugging Face",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI 和 Anthropic 关于密码学最新进展的联合声明",
+      "summary": "OpenAI 和 Anthropic 报告了一些在线使用的密码学的弱点，并支持更快地采用 NIST 的后量子标准，这些标准不受影响。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "扩大加州公务员的人工智能使用范围",
+      "summary": "符合条件的加利福尼亚州和地方机构可以获得 ChatGPT Enterprise，每个用户无需支付月平台费，并且使用费可享受 50% 的折扣。了解如何索取报价。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "Sierra 在 2 天内完成了 Codex 3 个月的工作",
+      "summary": "Sierra 使用 Codex 构建和扩展内部 AI 平台，帮助员工找到答案、准备会议、发布代码等。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "Copilot Fusion：编码代理中排名第一，成本仅为其三分之一",
+      "summary": "Copilot Fusion 为代理编码任务的每一轮选择模型、工作流程和推理工作。以下是我们如何构建它，以及它如何在人工分析编码代理指数上排名第一的原因。 Copilot Fusion 后：编码代理中排名第一，成本仅为三分之一，首先出现在 GitHub 博客上。",
+      "source": "GitHub Blog",
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "VS Code 中的 GitHub Copilot，2026 年 11 月发布",
+      "summary": "此变更日志重点介绍了 2026 年 11 月发布的 VS Code v1.145、v1.146、v1.147 和 v1.148 的关键更新。VS Code 2026 年 11 月版本中的 GitHub Copilot 帖子首先出现在 GitHub 博客 上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-04T20:53:47+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK",
+      "summary": "CodeQL 是 GitHub 代码扫描背后的静态分析引擎，它可以查找并修复代码中的安全问题。我们最近发布了 CodeQL 2.27.5 和 2.27.6。 CodeQL 2.27.5 带来了检测……CodeQL 2.27.5/6 提高了精度并更新了捆绑的 JDK，该帖子首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-04T09:57:29+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "market",
+      "title": "由于黄的事件推迟财务申报，英伟达股价进一步下跌",
+      "summary": "英伟达表示，它发现与黄事件相关的财务报告的内部控制存在“重大缺陷”。",
+      "source": "BBC Business",
+      "published_at": "2026-12-07T21:16:30+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "美联储即将加息是最容易的部分。接下来的事情将会更加困难",
+      "summary": "加息可能是美联储一段时间内必须做出的最简单的决定。",
+      "source": "CNBC",
+      "published_at": "2026-12-07T20:42:19+00:00",
+      "url": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "澳大利亚12月将利率维持在18年来的高位，因经济增长放缓而暂停加息",
+      "summary": "由于政策制定者权衡顽固的通胀与经济放缓，澳大利亚将基准现金利率维持在 18 年来的高位，暂停了五次加息。",
+      "source": "CNBC",
+      "published_at": "2026-12-08T04:08:35+00:00",
+      "url": "https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "由于周期性担忧打击人工智能股票，礼来公司提出了超越肥胖的增长理由",
+      "summary": "每个工作日，投资俱乐部都会发布最后冲刺；及时发布可操作的下午更新，正好赶上交易的最后一个小时。",
+      "source": "CNBC",
+      "published_at": "2026-12-07T19:47:37+00:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "“不好”——英伟达首席律师详细介绍了黄仁勋与涉嫌间谍的恋情",
+      "summary": "英伟达总法律顾问蒂姆·泰特在接受国会质询时做出了一系列爆料。",
+      "source": "BBC Technology",
+      "published_at": "2026-12-08T01:09:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "这是美国宇航局新罗马太空望远镜的第一张照片",
+      "summary": "美国宇航局发布了南希·格雷斯·罗马太空望远镜的前七张图像，该望远镜于八月发射，用于研究系外行星、暗物质和暗能量。它们包括银河系中心的 10 亿像素图像、船底座星云复合体的“十亿像素图像”以及天炉座 A 的“有史以来第一张高分辨率全景图”[…]",
+      "source": "The Verge",
+      "published_at": "2026-12-07T23:46:01+00:00",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "零售巨头 Woolworths 网站因新的疑似网络攻击而瘫痪",
+      "summary": "几天前，这家澳大利亚公司表示，一个包含 1400 万客户信息的数据库遭到泄露。",
+      "source": "BBC Technology",
+      "published_at": "2026-12-08T06:52:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "朝鲜人被告知使用应用程序为军舰捐款",
+      "summary": "报道称，朝鲜于 1974 年正式结束了税收制度，但政府征收筹款捐款。",
+      "source": "BBC World",
+      "published_at": "2026-12-08T04:19:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "投票选出您心目中的年度体育人物团队",
+      "summary": "阿森纳男子车队、梅赛德斯F1车队和欧洲索尔海姆杯车队入围BBC年度体育人物团队奖候选名单。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-08T06:30:23+00:00",
+      "url": "https://www.bbc.co.uk/sport/articles/ckge3x8yzd27o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4000/live/03665b30-f293-11f1-99a1-253766e7ad8b.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "如果美国政府关门，五角大楼准备从欧洲撤军并停止对乌克兰的援助",
+      "summary": "此举旨在向民主党和共和党施压，要求其在 12 月 11 日最后期限之前就预算达成协议。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-08T03:23:34+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
