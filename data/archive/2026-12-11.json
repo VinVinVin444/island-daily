@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T11:50:51.299467+00:00",
+  "ai_generated": false,
+  "machine_translated": true,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 移动版（抢先体验）",
+      "summary": "包括 Obsidian Desktop v1.16.1 之前的所有新功能和错误修复。此更新通过改进的导航栏和编辑器工具栏的选项卡切换和自定义选项改进了新的本机界面。 Android 上现已提供语音捕捉功能，并且现在可在主 + 按钮中使用捕捉功能，以便将快速笔记和语音捕捉直接添加到您保存的位置中。新增 通过手机滑动切换标签页。滑动…",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 桌面版（抢先体验）",
+      "summary": "此更新重新组织了文件和链接菜单，将可搜索的文件菜单添加到快速切换器，并允许您在注释中的查找和替换之间切换。新增功能 向快速切换器添加了可搜索的文件菜单。在文件或别名上按 →，或在打开 Native 界面的 iPhone 上向左滑动，搜索其菜单，或使用“搜索当前文件菜单”来查找打开的文件。在内部链接菜单中添加了“复制链接”，以复制保管库链接中的链接...",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 2026 年 10 月",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，我们就......",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian插件的未来",
+      "summary": "今天，我们很高兴推出Obsidian社区，这是Obsidian插件和主题的新目录和开发人员仪表板。自 2020 年 Obsidian API 发布以来，我们出色的社区已经创建了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿！我们的目标是让任何人都能轻松、安全地构建、分发、发现和使用插件和主题。今天的发布会是……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "当服务器请求可选的 TLS 客户端证书时，requestUrl 失败并显示 ERR_SSL_CLIENT_AUTH_CERT_NEEDED",
+      "summary": "问题 当服务器请求可选的 TLS 客户端证书时，即使不需要证书即可访问所请求的资源，Obsidian 的 requestUrl API 也会失败并显示 net::ERR_SSL_CLIENT_AUTH_CERT_NEEDED。使用 Obsidian 1.13.7 (Electron 43.3.0) 的 Nextcloud Sync 插件遇到了该问题。插件开发人员确认这无法在插件级别处理。预期行为 requestUrl 应继续 TLS...",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-12-11T07:36:52+00:00",
+      "url": "https://forum.obsidian.md/t/requesturl-fails-with-err-ssl-client-auth-cert-needed-when-server-requests-an-optional-tls-client-certificate/122763",
+      "image": "",
+      "author": "spi4830",
+      "is_recent": false
+    },
+    {
+      "category": "obsidian",
+      "title": "1.15.1",
+      "summary": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-11-12T15:43:18+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Apple Watch Quick Capture、Hide Markdown syntax、Notifications API。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-12-03T21:54:19.572416+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": true,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。"
+    },
+    {
+      "category": "ai",
+      "title": "投资旧金山",
+      "summary": "OpenAI 承诺向住房加速器基金提供高达 1 亿美元的贷款。目标是帮助旧金山陷入停滞的住房项目破土动工。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "尊重人权捍卫者",
+      "summary": "在人权日，OpenAI 为使用人工智能的人权捍卫者分享资源。了解如何保护您的帐户、管理数据和报告问题。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "澳大利亚用户的其他隐私信息",
+      "summary": "了解 OpenAI 的计算机程序可能使用哪些个人信息来管理帐户并为澳大利亚用户提供个性化服务。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "Nemotron 模型背后的开放数据",
+      "summary": "",
+      "source": "Hugging Face",
+      "published_at": "2026-12-10T19:15:09+00:00",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot 中的编程工具调用",
+      "summary": "现在，您可以选择在 GitHub Copilot CLI、GitHub Copilot 应用、Visual Studio Code 和 Copilot SDK（公共预览版中提供）中调用编程工具。 GitHub Copilot 中调用的编程工具一文首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-10T19:34:24+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Desktop 4.0：Copilot 辅助和每个帐户的提交",
+      "summary": "GitHub Desktop 4.0 现已推出，对提交方式进行了两项重大更改：每个帐户都有自己的提交身份，GitHub Copilot 会将您的更改分组为您的重点提交。 GitHub Desktop 4.0：Copilot 辅助和每帐户提交一文首先出现在 GitHub 博客 上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-10T17:56:49+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot 中的图像生成已普遍可用",
+      "summary": "既然此功能已普遍可用，您可以在聊天中描述所需的图像并获取可在项目中使用的文件。 GitHub Copilot 中的图像生成普遍可用的帖子首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-10T17:42:01+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "比尔·盖茨表示，随着人工智能的激增，网络攻击将“每周发生”",
+      "summary": "微软联合创始人发出警告之际，越来越多的科技行业领导者提出了人工智能监管建议。",
+      "source": "CNBC",
+      "published_at": "2026-12-11T11:34:51+00:00",
+      "url": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "纳斯达克、芝加哥期权交易所加速华尔街进军代币化证券",
+      "summary": "纳斯达克和芝加哥期权交易所正在推进发行人主导的股票和 ETF 代币化计划，纳斯达克的目标是在 2027 年第二季度推出。",
+      "source": "CNBC",
+      "published_at": "2026-12-10T20:59:16+00:00",
+      "url": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "尽管黄仁勋发誓要彻底改革英伟达的芯片销售，但他的证词激怒了美国立法者",
+      "summary": "就在黄仁勋向美国议员发表上述言论的几天前，他承认该公司的人工智能芯片被走私到中国，引发了人们对国家安全的担忧。",
+      "source": "BBC Business",
+      "published_at": "2026-12-11T11:15:53+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6f5/live/64cd4970-f4d6-11f1-9160-45f9eb3457b6.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "印度和英国在苏格兰威士忌问题上陷入僵局。这是一个味道。",
+      "summary": "印度是世界上最大的威士忌市场之一，尽管与英国达成了广泛的贸易协议，但印度在烈酒关税方面仍存在顽固的争议。",
+      "source": "NYT Business",
+      "published_at": "2026-12-11T10:04:24+00:00",
+      "url": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11xp-whisky-vtbj/11xp-whisky-vtbj-mediumSquareAt3X.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "黄仁勋表示，英伟达将“保留人工智能云系统的所有权”，以打击芯片走私",
+      "summary": "英伟达首席执行官黄仁勋表示，该公司将采取新的合规政策，以应对芯片走私的担忧。据彭博社早些时候报道，黄仁勋在为美国众议院情报委员会闭门听证会准备的讲话中表示，英伟达将“保留其向地区云提供商提供的计算机系统的所有权”。 “有 […]",
+      "source": "The Verge",
+      "published_at": "2026-12-10T21:28:16+00:00",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "哈里、梅根和前首相的护照似乎已被泄露",
+      "summary": "参与此次泄露事件的安全研究人员表示，他揭露了六个国家移民系统的缺陷，使他能够获得数以百万计的护照和签证。",
+      "source": "BBC Technology",
+      "published_at": "2026-12-11T11:02:30+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ef0/live/5675be80-f54d-11f1-a3b0-edb0cfb0b68a.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "经过强烈抗议后，Chamberlain 决定不拥有您的数据",
+      "summary": "周五，我们告诉你车库门开启器巨头 Chamberlain 似乎给了自己一个永久许可，可以对你的数据做任何它想做的事，包括训练人工智能，新的 MyQ 服务条款将于 1 月 6 日生效，适用于 Chamberlain 和 Liftmaster 开启器和摄像头。但该公司似乎对此做了更好的考虑。 […]",
+      "source": "The Verge",
+      "published_at": "2026-12-11T09:07:13+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "特朗普祝贺以色列新任总理艾森科特，内塔尼亚胡誓言继续战斗",
+      "summary": "以色列新政府在驱逐本杰明·内塔尼亚胡后就职，美国总统邀请加迪·艾森科特访问白宫。",
+      "source": "BBC World",
+      "published_at": "2026-12-11T11:40:39+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "英国经济十月停滞但总体增长强劲",
+      "summary": "十月份经济未能增长，弱于分析师预期。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-11T10:07:51+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "美国封锁导致古巴人的心理健康状况濒临崩溃",
+      "summary": "特朗普政府对古巴的“极限施压”政策加剧了本已严峻的能源危机。",
+      "source": "BBC World",
+      "published_at": "2026-12-11T06:03:06+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c60mdjg9vnv8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f026/live/280ecc60-f3d8-11f1-a177-cdd300155b36.jpg",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
