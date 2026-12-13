@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T12:01:56.074184+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T09:50:30.973016+00:00",
   "ai_generated": false,
   "machine_translated": true,
   "translation_complete": false,
@@ -19,7 +19,7 @@
     {
       "category": "obsidian",
       "title": "Obsidian 1.16.1 桌面版（抢先体验）",
-      "summary": "本次更新重新整理了文件和链接菜单，在快速切换器中添加了可搜索的文件菜单，并让您能够在笔记中切换查找和替换功能。新增将可搜索的文件菜单添加到快速切换器。在文件或别名上按 → ，或在启用原生界面的 iPhone 上向左滑动，即可搜索其菜单，或对已打开的文件使用“搜索当前文件菜单”。在内部链接菜单中添加了“复制链接”，以便复制您 Vault 中的链接……",
+      "summary": "此更新重新组织了文件和链接菜单，将可搜索的文件菜单添加到快速切换器，并允许您在注释中的查找和替换之间切换。新增功能 向快速切换器添加了可搜索的文件菜单。在文件或别名上按 →，或在打开 Native 界面的 iPhone 上向左滑动，搜索其菜单，或使用“搜索当前文件菜单”来查找打开的文件。在内部链接菜单中添加了“复制链接”，以复制保管库链接中的链接...",
       "source": "Obsidian 官方更新日志",
       "published_at": "2026-12-09T00:00:00+00:00",
       "url": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
@@ -90,37 +90,47 @@
       "published_at": "2026-12-11T19:00:00+00:00",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "image": "",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "ai",
-      "title": "缓解电网拥堵",
-      "summary": "CANOS-PST和CANOS-Switch帮助电网运营商在毫秒内缓解电网拥堵。",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-11T14:59:34+00:00",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "image": "",
-      "is_recent": false
-    },
-    {
-      "category": "ai",
-      "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围",
-      "summary": "Millenium 正在根据一项多年协议扩大对 ChatGPT 和 Codex 的访问。 OpenAI 工程师将继续与该投资公司的团队合作。",
+      "title": "用人工智能重建分子结构",
+      "summary": "OpenAI 和 Ligo Biosciences 构建了 CryoAnalysisBench，用于在 100 项冷冻电镜任务上测试 AI。 GPT-6.2 Astra 在一些更简单的分子结构上与专家结果相匹配。",
       "source": "OpenAI 官方",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
       "image": "",
       "is_recent": true
     },
     {
       "category": "ai",
-      "title": "Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug",
-      "summary": "Mozilla 报告称，在大约三周的 GPT-6 Cyber​​ 测试中发现了 146 个 Firefox 错误。其浏览器工程师在将调查结果送达用户之前对其进行评估并审查修复程序。",
+      "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
+      "summary": "了解 OpenAI 和 Moonshot 如何通过聊天内警告和临时帐户暂停来加强 ChatGPT 保障措施，以帮助防止与暴力相关的伤害。",
       "source": "OpenAI 官方",
-      "published_at": "2026-12-11T00:00:00+00:00",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
       "image": "",
       "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
+      "summary": "马自达和 OpenAI 探索用于汽车设计的人工智能代理，利用模拟来测试碰撞部件、改善空气动力学并为未来的研究提供信息。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot 中的决策模型",
+      "summary": "您现在可以在 Copilot SDK 和所有客户端的公共预览中以编程方式使用决策模型。 GitHub Copilot 中的后决策模型首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-12T20:14:56+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "image": "",
+      "is_recent": false
     },
     {
       "category": "dev",
@@ -130,7 +140,7 @@
       "published_at": "2026-12-12T00:11:13+00:00",
       "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
       "image": "",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "dev",
@@ -140,16 +150,36 @@
       "published_at": "2026-12-12T00:36:06+00:00",
       "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
       "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "market",
+      "title": "人工智能融资担忧和鹰派美联储重创股市。这是我们购买和出售的东西",
+      "summary": "我们削减了一些头寸，并选择性地逢低买入了其他股票。",
+      "source": "CNBC",
+      "published_at": "2026-12-12T15:33:14+00:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/12/ai-financing-fears-and-a-hawkish-fed-hammer-stocks-heres-what-were-buying-and-selling.html",
+      "image": "",
       "is_recent": false
     },
     {
-      "category": "dev",
-      "title": "在截止日期之前：Cloudflare 如何升级您的域的加密技术",
-      "summary": "新披露的加密弱点正在推动向后量子加密的紧急迁移，浏览器将从 2027 年 3 月开始拒绝 P-256 CA 密钥。以下是 Cloudflare 目前如何保护您的域以及您可以采取的提高安全性的步骤。",
-      "source": "Cloudflare Blog",
-      "published_at": "2026-12-11T15:59:41+00:00",
-      "url": "https://blog.cloudflare.com/pq-your-domain/",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9GSDSWYS5EDW5H21G0WXNAJ.png",
+      "category": "market",
+      "title": "“不要爬到办公桌下”的情况，但随着增长恐慌担忧加剧，骏利亨德森投资者发出牛市警告",
+      "summary": "Janus Henderson Investors 的 Michael Contopoulos 警告称，美联储可能会陷入困境。",
+      "source": "CNBC",
+      "published_at": "2026-12-12T18:00:01+00:00",
+      "url": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "“不是一个半空的市场”：Pimco 将固定收益 ETF 视为应对波动性的关键工具",
+      "summary": "Pimco 的 Jerome Schneider 表示，高收益固定收益交易所交易基金是投资者应对动荡股市的战略方式。",
+      "source": "CNBC",
+      "published_at": "2026-12-12T16:00:01+00:00",
+      "url": "https://www.cnbc.com/2026/12/12/pimcos-playbook-for-fighting-market-volatility-includes-bond-etfs.html",
+      "image": "",
       "is_recent": false
     },
     {
@@ -157,99 +187,69 @@
       "title": "美国对亚洲的贸易和技术压力可能是墨西哥的开口",
       "summary": "由于对中国的担忧，美国新的芯片限制和关税正在给东南亚带来压力。墨西哥希望获胜。",
       "source": "NYT Business",
-      "published_at": "2026-12-12T10:01:37+00:00",
+      "published_at": "2026-12-12T10:01:38+00:00",
       "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
       "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-asia-latam-01-kmhw/11int-asia-latam-01-kmhw-mediumSquareAt3X.jpg",
       "is_recent": false
     },
     {
-      "category": "market",
-      "title": "欧洲正在押注本土能源初创公司来推动其人工智能雄心",
-      "summary": "随着人工智能电力需求和清洁技术供应风险的增加，欧洲初创公司正在为电池、存储和合成燃料筹集资金。",
-      "source": "CNBC",
-      "published_at": "2026-12-12T06:00:01+00:00",
-      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
-      "image": "",
-      "is_recent": false
-    },
-    {
-      "category": "market",
-      "title": "2026年市场价值投资大幅领先成长股。还有时间换班吗？",
-      "summary": "成长型股票的多年运行已于 2026 年结束。价值投资是否以一种值得投资者关注的方式回归？",
-      "source": "CNBC",
-      "published_at": "2026-12-11T19:21:19+00:00",
-      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
-      "image": "",
-      "is_recent": false
-    },
-    {
-      "category": "market",
-      "title": "布卢门撒尔敦促谷歌调查潜在的学校技术“垄断”",
-      "summary": "这位康涅狄格州参议员表示，联邦机构应该调查谷歌是否利用其在美国学校的大量存在来推动其人工智能技术的发展。进入教室。",
-      "source": "NYT Business",
-      "published_at": "2026-12-11T16:36:22+00:00",
-      "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
-      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-google-schools-antitrust-twpv/11biz-google-schools-antitrust-twpv-mediumSquareAt3X.jpg",
-      "is_recent": false
-    },
-    {
       "category": "digital",
-      "title": "瑞安航空 (Ryanair) 和 Jet2 遭遇 575,000 名乘客数据泄露",
-      "summary": "Ryanair 表示约 500,000 名乘客的数据泄露，而 Jet2 表示 75,000 名乘客的“有限个人数据”受到影响",
-      "source": "BBC Technology",
-      "published_at": "2026-12-12T11:14:55+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
-      "is_recent": false
-    },
-    {
-      "category": "digital",
-      "title": "黄仁勋不确定自己是否有安全许可。这怎么可能？",
-      "summary": "这位英伟达老板向美国立法者提供的证词引发了人们对其处理国家安全问题的方式的更多质疑。",
-      "source": "BBC Technology",
-      "published_at": "2026-12-11T21:49:15+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
-      "is_recent": false
-    },
-    {
-      "category": "digital",
-      "title": "这是微软的新Windows 11壁纸",
-      "summary": "本月早些时候，我透露微软计划在 Windows 11 操作系统首次推出五年后更改其默认壁纸。今天，微软展示了其新的 Windows 11 壁纸系列，其中一系列设计取代了当前的默认壁纸 Bloom。共有三个集合，所有这些都可以在 [...]",
+      "title": "研究人员通过视频游戏阻止人工智能网络攻击",
+      "summary": "安全公司 Tracebit 证明，在某些情况下，视频游戏可能会分散负责执行网络攻击的人工智能代理的注意力。在实验环境中，研究人员要求多个代理对易受攻击的 AWS 环境进行安全评估。但研究人员在他们的道路上留下了障碍，以俄罗斯方块、太空入侵者、突破等为模型的游戏，[…]",
       "source": "The Verge",
-      "published_at": "2026-12-11T18:10:38+00:00",
-      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "published_at": "2026-12-12T19:13:02+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "我测试了一堆 Switch 2 屏幕保护膜，这些是最好的",
+      "summary": "玻璃屏幕保护膜是我强烈推荐给每位 Nintendo Switch 2 用户的为数不多的必需品之一。事实上，应该优先考虑的是尽快将其粘贴到控制台的屏幕上，以避免意外划伤。为了测试下面的候选者，我安装并移除了 Switch 2 屏幕保护膜 [...]",
+      "source": "The Verge",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "url": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "OpenAI 的新水和电力数据缺乏大局观",
+      "summary": "OpenAI 用芝麻籽和看电视的时间来衡量其对环境的影响，而不是数据中心在社区中实际产生的费用。在本周发布的一份新技术报告和博客文章中，OpenAI 透露，单个 ChatGPT 查询平均消耗 0.33 瓦时的能量，或者大约 15 秒的电视时间 […]",
+      "source": "The Verge",
+      "published_at": "2026-12-12T17:24:57+00:00",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
       "image": "",
       "is_recent": false
     },
     {
       "category": "world",
-      "title": "加沙医生拯救在以色列空袭中丧生的母亲产下的婴儿",
-      "summary": "最近的袭击粉碎了人们对以色列新总理加迪·艾森科特上任所持的谨慎乐观态度。",
-      "source": "BBC World",
-      "published_at": "2026-12-12T11:25:39+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+      "title": "白金汉宫对安德鲁银行家与朝鲜的联系发出警告",
+      "summary": "白金汉宫向外国政府转发了有关前安德鲁王子商业伙伴的信息。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-13T06:01:25+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/346a/live/dddafcc0-f56e-11f1-a177-cdd300155b36.jpg",
       "is_recent": false
     },
     {
       "category": "world",
-      "title": "参议院通过拨款法案以避免美国政府关门",
-      "summary": "参议院投票支持众议院已通过的支出法案，并将该法案发送给特朗普总统。",
-      "source": "BBC World",
-      "published_at": "2026-12-12T03:54:14+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+      "title": "海耶斯曾经令人畏惧的美国队是否失去了光环？",
+      "summary": "美国队是女足强国，并以创纪录的四次夺冠纪录进军 2027 年女足世界杯，但她们是否失去了光环？",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-13T08:42:42+00:00",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d144/live/3bf624d0-f6d5-11f1-a11e-7d1d67700488.jpg",
       "is_recent": false
     },
     {
       "category": "world",
-      "title": "尼日利亚的“服从”运动能否再次将网络能量转化为政治权力？",
-      "summary": "彼得·奥比 (Peter Obi) 竞选总统时，运动支离破碎，国家面临经济压力。",
+      "title": "500份申请却无缘：一名尖子生在中国的求职之战",
+      "summary": "对于中国毕业生来说，学位会带来更好生活的信念在经济放缓的情况下正在崩溃。",
       "source": "BBC World",
-      "published_at": "2026-12-12T03:26:49+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2cc/live/35fe7b60-f27d-11f1-8165-b54a730d8d42.jpg",
+      "published_at": "2026-12-12T22:59:55+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5425/live/63aaf7f0-f633-11f1-a11e-7d1d67700488.jpg",
       "is_recent": false
     }
   ],

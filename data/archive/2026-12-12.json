@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T12:01:56.074184+00:00",
+  "ai_generated": false,
+  "machine_translated": true,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 移动版（抢先体验）",
+      "summary": "包括 Obsidian Desktop v1.16.1 之前的所有新功能和错误修复。此更新通过改进的导航栏和编辑器工具栏的选项卡切换和自定义选项改进了新的本机界面。 Android 上现已提供语音捕捉功能，并且现在可在主 + 按钮中使用捕捉功能，以便将快速笔记和语音捕捉直接添加到您保存的位置中。新增 通过手机滑动切换标签页。滑动…",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 桌面版（抢先体验）",
+      "summary": "本次更新重新整理了文件和链接菜单，在快速切换器中添加了可搜索的文件菜单，并让您能够在笔记中切换查找和替换功能。新增将可搜索的文件菜单添加到快速切换器。在文件或别名上按 → ，或在启用原生界面的 iPhone 上向左滑动，即可搜索其菜单，或对已打开的文件使用“搜索当前文件菜单”。在内部链接菜单中添加了“复制链接”，以便复制您 Vault 中的链接……",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 2026 年 10 月",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，我们就......",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian插件的未来",
+      "summary": "今天，我们很高兴推出Obsidian社区，这是Obsidian插件和主题的新目录和开发人员仪表板。自 2020 年 Obsidian API 发布以来，我们出色的社区已经创建了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿！我们的目标是让任何人都能轻松、安全地构建、分发、发现和使用插件和主题。今天的发布会是……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "当服务器请求可选的 TLS 客户端证书时，requestUrl 失败并显示 ERR_SSL_CLIENT_AUTH_CERT_NEEDED",
+      "summary": "问题 当服务器请求可选的 TLS 客户端证书时，即使不需要证书即可访问所请求的资源，Obsidian 的 requestUrl API 也会失败并显示 net::ERR_SSL_CLIENT_AUTH_CERT_NEEDED。使用 Obsidian 1.13.7 (Electron 43.3.0) 的 Nextcloud Sync 插件遇到了该问题。插件开发人员确认这无法在插件级别处理。预期行为 requestUrl 应继续 TLS...",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-12-11T07:36:52+00:00",
+      "url": "https://forum.obsidian.md/t/requesturl-fails-with-err-ssl-client-auth-cert-needed-when-server-requests-an-optional-tls-client-certificate/122763",
+      "image": "",
+      "author": "spi4830",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "1.15.1",
+      "summary": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-11-12T15:43:18+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Apple Watch Quick Capture、Hide Markdown syntax、Notifications API。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-12-03T21:54:19.572416+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": true,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。"
+    },
+    {
+      "category": "ai",
+      "title": "GPT-6.3 Astra 简介",
+      "summary": "我们推出 GPT‑6.3 Astra，这是我们的新旗舰型号，可满足您最艰苦的工作。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "缓解电网拥堵",
+      "summary": "CANOS-PST和CANOS-Switch帮助电网运营商在毫秒内缓解电网拥堵。",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-11T14:59:34+00:00",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "Millenium 扩大了 OpenAI 模型和专业知识的访问范围",
+      "summary": "Millenium 正在根据一项多年协议扩大对 ChatGPT 和 Codex 的访问。 OpenAI 工程师将继续与该投资公司的团队合作。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "Mozilla 如何使用 GPT-6 Cyber​​ 发现 146 个 Firefox bug",
+      "summary": "Mozilla 报告称，在大约三周的 GPT-6 Cyber​​ 测试中发现了 146 个 Firefox 错误。其浏览器工程师在将调查结果送达用户之前对其进行评估并审查修复程序。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot 使用情况报告的改进",
+      "summary": "我们修复了将 Copilot 代码审查计为 Copilot 云代理活动的错误。我们还更改了代码审查会话的计数方式，因此现在每次审查都算一次。您可能会看到较低的云代理co… GitHub Copilot 使用报告的改进一文首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-12T00:11:13+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot 中的 GPT-6.3 Astra",
+      "summary": "OpenAI 最新的 Astra 模型 GPT-6.3 Astra 现已在 GitHub Copilot 中全面发布。它专为代理编码、长时间运行的任务和终端工作而设计。在早期测试中，GPT-6.3 Astra sol…GitHub Copilot 中的 GPT-6.3 Astra 帖子首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-12T00:36:06+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "在截止日期之前：Cloudflare 如何升级您的域的加密技术",
+      "summary": "新披露的加密弱点正在推动向后量子加密的紧急迁移，浏览器将从 2027 年 3 月开始拒绝 P-256 CA 密钥。以下是 Cloudflare 目前如何保护您的域以及您可以采取的提高安全性的步骤。",
+      "source": "Cloudflare Blog",
+      "published_at": "2026-12-11T15:59:41+00:00",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9GSDSWYS5EDW5H21G0WXNAJ.png",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "美国对亚洲的贸易和技术压力可能是墨西哥的开口",
+      "summary": "由于对中国的担忧，美国新的芯片限制和关税正在给东南亚带来压力。墨西哥希望获胜。",
+      "source": "NYT Business",
+      "published_at": "2026-12-12T10:01:37+00:00",
+      "url": "https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11int-asia-latam-01-kmhw/11int-asia-latam-01-kmhw-mediumSquareAt3X.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "欧洲正在押注本土能源初创公司来推动其人工智能雄心",
+      "summary": "随着人工智能电力需求和清洁技术供应风险的增加，欧洲初创公司正在为电池、存储和合成燃料筹集资金。",
+      "source": "CNBC",
+      "published_at": "2026-12-12T06:00:01+00:00",
+      "url": "https://www.cnbc.com/2026/12/12/-europe-energy-startups-ai-power-demand.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "2026年市场价值投资大幅领先成长股。还有时间换班吗？",
+      "summary": "成长型股票的多年运行已于 2026 年结束。价值投资是否以一种值得投资者关注的方式回归？",
+      "source": "CNBC",
+      "published_at": "2026-12-11T19:21:19+00:00",
+      "url": "https://www.cnbc.com/2026/12/11/value-growth-stocks-investing.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "布卢门撒尔敦促谷歌调查潜在的学校技术“垄断”",
+      "summary": "这位康涅狄格州参议员表示，联邦机构应该调查谷歌是否利用其在美国学校的大量存在来推动其人工智能技术的发展。进入教室。",
+      "source": "NYT Business",
+      "published_at": "2026-12-11T16:36:22+00:00",
+      "url": "https://www.nytimes.com/2026/12/11/business/blumenthal-google-ai-schools.html",
+      "image": "https://static01.nyt.com/images/2026/12/11/multimedia/11biz-google-schools-antitrust-twpv/11biz-google-schools-antitrust-twpv-mediumSquareAt3X.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "瑞安航空 (Ryanair) 和 Jet2 遭遇 575,000 名乘客数据泄露",
+      "summary": "Ryanair 表示约 500,000 名乘客的数据泄露，而 Jet2 表示 75,000 名乘客的“有限个人数据”受到影响",
+      "source": "BBC Technology",
+      "published_at": "2026-12-12T11:14:55+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "黄仁勋不确定自己是否有安全许可。这怎么可能？",
+      "summary": "这位英伟达老板向美国立法者提供的证词引发了人们对其处理国家安全问题的方式的更多质疑。",
+      "source": "BBC Technology",
+      "published_at": "2026-12-11T21:49:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b237/live/5c87dfe0-f4e6-11f1-8195-9b194497d3ab.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "这是微软的新Windows 11壁纸",
+      "summary": "本月早些时候，我透露微软计划在 Windows 11 操作系统首次推出五年后更改其默认壁纸。今天，微软展示了其新的 Windows 11 壁纸系列，其中一系列设计取代了当前的默认壁纸 Bloom。共有三个集合，所有这些都可以在 [...]",
+      "source": "The Verge",
+      "published_at": "2026-12-11T18:10:38+00:00",
+      "url": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "加沙医生拯救在以色列空袭中丧生的母亲产下的婴儿",
+      "summary": "最近的袭击粉碎了人们对以色列新总理加迪·艾森科特上任所持的谨慎乐观态度。",
+      "source": "BBC World",
+      "published_at": "2026-12-12T11:25:39+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2707/live/b8e27460-f619-11f1-86ec-f5133ef2b269.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "参议院通过拨款法案以避免美国政府关门",
+      "summary": "参议院投票支持众议院已通过的支出法案，并将该法案发送给特朗普总统。",
+      "source": "BBC World",
+      "published_at": "2026-12-12T03:54:14+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "尼日利亚的“服从”运动能否再次将网络能量转化为政治权力？",
+      "summary": "彼得·奥比 (Peter Obi) 竞选总统时，运动支离破碎，国家面临经济压力。",
+      "source": "BBC World",
+      "published_at": "2026-12-12T03:26:49+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2cc/live/35fe7b60-f27d-11f1-8165-b54a730d8d42.jpg",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
