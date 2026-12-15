@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T10:20:18.183718+00:00",
+  "ai_generated": false,
+  "machine_translated": true,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 移动版（抢先体验）",
+      "summary": "包括 Obsidian Desktop v1.16.1 之前的所有新功能和错误修复。此更新通过改进的导航栏和编辑器工具栏的选项卡切换和自定义选项改进了新的本机界面。 Android 上现已提供语音捕捉功能，并且现在可在主 + 按钮中使用捕捉功能，以便将快速笔记和语音捕捉直接添加到您保存的位置中。新增 通过手机滑动切换标签页。滑动…",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 桌面版（抢先体验）",
+      "summary": "此更新重新组织了文件和链接菜单，将可搜索的文件菜单添加到快速切换器，并允许您在注释中的查找和替换之间切换。新增功能 向快速切换器添加了可搜索的文件菜单。在文件或别名上按 →，或在打开 Native 界面的 iPhone 上向左滑动，搜索其菜单，或使用“搜索当前文件菜单”来查找打开的文件。在内部链接菜单中添加了“复制链接”，以复制保管库链接中的链接...",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 2026 年 10 月",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，新的……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian插件的未来",
+      "summary": "今天，我们很高兴推出Obsidian社区，这是Obsidian插件和主题的新目录和开发人员仪表板。自 2020 年 Obsidian API 发布以来，我们出色的社区已经创建了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿！我们的目标是让任何人都能轻松、安全地构建、分发、发现和使用插件和主题。今天的发布会是……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian-plugin-dev-kit：从一个开发依赖项构建、扫描、测试和发布插件",
+      "summary": "大家好。我维护三个插件：Snipsy、Dashy 和 Garmy。每个都有自己的构建脚本、lint 配置、发布脚本和测试工具，而且它们都在漂移。移动版本的修复涉及三个插件中的两个；第三个是为 Node 捆绑的，引入了读取 process.env 的代码，但在每部手机上都失败了，而桌面工作正常。我将共享工具移至一个开发依赖项，obsidian-plugin-dev-kit (CLI opdk)，以及所有...",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-11-14T15:00:08+00:00",
+      "url": "https://forum.obsidian.md/t/obsidian-plugin-dev-kit-build-scan-test-and-release-a-plugin-from-one-dev-dependency/121945",
+      "image": "",
+      "author": "dimagious",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "1.15.1",
+      "summary": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-11-12T15:43:18+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Apple Watch Quick Capture、Hide Markdown syntax、Notifications API。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-12-03T21:54:19.572416+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": true,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。"
+    },
+    {
+      "category": "ai",
+      "title": "用人工智能重建分子结构",
+      "summary": "OpenAI 和 Ligo Biosciences 构建了 CryoAnalysisBench，用于在 100 项冷冻电镜任务上测试 AI。 GPT-6.2 Astra 在一些更简单的分子结构上与专家结果相匹配。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI 和 Moonshot 合作推出早期干预措施，帮助预防与暴力相关的伤害",
+      "summary": "了解 OpenAI 和 Moonshot 如何通过聊天内警告和临时帐户暂停来加强 ChatGPT 保障措施，以帮助防止与暴力相关的伤害。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
+      "summary": "马自达和 OpenAI 探索用于汽车设计的人工智能代理，利用模拟来测试碰撞部件、改善空气动力学并为未来的研究提供信息。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "GPT-6.3 Astra 简介",
+      "summary": "我们推出 GPT‑6.3 Astra，这是我们的新旗舰型号，可满足您最艰苦的工作。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-11T19:00:00+00:00",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot 中的决策模型",
+      "summary": "您现在可以在 Copilot SDK 和所有客户端的公共预览中以编程方式使用决策模型。 GitHub Copilot 中的后决策模型首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-12T20:14:56+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "在 GitHub Copilot 应用程序中处理 Word、Excel 和 PowerPoint 文件",
+      "summary": "并非所有工作都在代码中进行，现在您无需离开 GitHub Copilot 应用程序即可使用 Word、Excel 和 PowerPoint 文件。起草产品计划、构建发布演示文稿或分析产品……在 GitHub Copilot 应用程序中使用 Word、Excel 和 PowerPoint 文件一文首先出现在 GitHub 博客 上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-10T06:51:01+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot 使用情况报告的改进",
+      "summary": "我们修复了将 Copilot 代码审查计为 Copilot 云代理活动的错误。我们还更改了代码审查会话的计数方式，因此现在每次审查都算一次。您可能会看到较低的云代理co... GitHub Copilot 使用报告的改进一文首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-12T00:11:13+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "market",
+      "title": "分析师表示，随着同行大幅下调盈利预期，英伟达应该为芯片行业提供帮助并下调指引",
+      "summary": "英伟达将 2027 年收入增长预测从 75% 下调至 55% 至 60% 之间，可能会重新调整投资者的预期，并帮助芯片股触底。",
+      "source": "CNBC",
+      "published_at": "2026-12-14T06:49:05+00:00",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "大多数人无法参与的庞大影子股票市场",
+      "summary": "私营初创企业已经成熟为一个主要的投资领域，拥有 OpenAI 等价值数万亿美元的公司。但只有富人才能获得它们。",
+      "source": "NYT Business",
+      "published_at": "2026-12-14T10:01:39+00:00",
+      "url": "https://www.nytimes.com/2026/12/14/technology/private-market-start-up-ipo.html",
+      "image": "https://static01.nyt.com/images/2026/12/04/business/00private-markets/00private-markets-mediumSquareAt3X.png",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "沃什杀死了美联储看跌期权。这就是我们对股票的态度的改变",
+      "summary": "前方可能会充满痛苦，但有太多理由让我们坚持到底。",
+      "source": "CNBC",
+      "published_at": "2026-12-13T17:35:20+00:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/cramer-warsh-killed-the-fed-put-how-that-changes-our-approach-to-stocks.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "韩国总统告诉 CNBC，现在可能是购买该国股票的“最便宜的时机”",
+      "summary": "韩国总统李在明在接受美国全国广播公司财经频道 (CNBC) 丽莎·金 (Lisa Kim) 专访时，讨论了股市和解决“韩国折扣”问题的努力。",
+      "source": "CNBC",
+      "published_at": "2026-12-13T23:00:01+00:00",
+      "url": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "Boox 的 Picco 夺得微型电子阅读器桂冠",
+      "summary": "Boox 的手机大小的 Palma 是首批便携式电子阅读器之一，而 Xteink 的设备由于体积更小、价格更便宜，在过去的一年里迅速成为流行的替代品。 Picco 是 Boox 与 Xteink 电子阅读器竞争的尝试，将 Android 换成专注于阅读的简化软件，而不是试图复制手机的所有内容 […]",
+      "source": "The Verge",
+      "published_at": "2026-12-13T15:00:00+00:00",
+      "url": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "Meta 解决了 Instagram、Facebook 和 WhatsApp 宕机后的中断问题",
+      "summary": "Meta 发言人表示，它“尽快”解决了问题并向用户道歉。",
+      "source": "BBC Technology",
+      "published_at": "2026-12-14T09:52:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f97a/live/4956e470-f7a2-11f1-b770-bfef53247cca.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "人类老板说“我们不知道”人工智能模型如何工作",
+      "summary": "阿莫迪告诉英国广播公司美国新闻合作伙伴哥伦比亚广播公司：“这更像是种植植物，而不是设计一座桥梁。”",
+      "source": "BBC Technology",
+      "published_at": "2026-12-14T04:45:19+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e107/live/14a09ba0-f76a-11f1-8ba1-7542c16ae33b.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "英国石油公司 (BP) 同意斥资 36 亿美元退出北海 60 年后",
+      "summary": "此举可能会引发有关英国能源战略及其石油和天然气行业未来的新辩论。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-14T10:01:31+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40d6/live/30546d40-f75b-11f1-b627-5d0a472f14c5.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "尼日利亚是世界上冲突最严重的国家，仅次于乌克兰",
+      "summary": "在 2027 年 1 月总统选举之前，暴力事件也引起了人们的担忧。",
+      "source": "BBC World",
+      "published_at": "2026-12-14T10:00:36+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/af96/live/8e5b8e10-f782-11f1-8d39-35e8c7b540ed.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "特朗普下周将在佛罗里达州接待以色列新总理",
+      "summary": "这将是自特朗普周四赢得以色列议员足够支持组建政府以来与特朗普的首次会面。",
+      "source": "BBC World",
+      "published_at": "2026-12-14T05:17:58+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2853/live/989cc370-f779-11f1-ba1c-cb8c1304de57.jpg",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
