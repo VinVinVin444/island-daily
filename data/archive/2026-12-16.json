@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T16:19:00.841888+00:00",
+  "ai_generated": false,
+  "machine_translated": false,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 Mobile (Early access)",
+      "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.1 . This update improves the new native interface with revamped tab switching and customization options for the navigation bar and editor toolbar. Voice capture is now available on Android, and capture is now available in the primary + button, for quick notes and voice capture added directly to your saved Locations. New Added switching tabs by swiping on phones. Swipe sideways along the bar at the bottom of the screen to move to the next or previous tab. Added Settings → Interface → Navigation to choose and reorder the button…",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 Desktop (Early access)",
+      "summary": "This update reorganizes file and link menus, adds searchable file menus to the Quick switcher , and lets you switch between find and replace in a note. New Added searchable file menus to the Quick switcher . Press → on a file or alias, or swipe left on it on iPhone with Native interface on, to search its menu, or use “Search current file menu” for the open file. Added “Copy link” to internal link menus to copy a link in your vault’s link format. Improvements Menus File and link menus across the app now group related actions together and put common commands within easier reach. File actions in…",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian October 2026",
+      "summary": "O_O is back! Every October, the Obsidian community turns “I should make that” into “I made that!” Whether you’ve been tinkering with a plugin, theme, vault, guide, or video, this is your month to finish it and share it. This year the Obsidian team will also be working on our own project, a new survey we’re calling State of Obsidian . Take the State of Obsidian survey In May, we launched the new Obsidian Community , and since then the number of plugins and themes has more than doubled to over 8,000 projects! We thought this would be a great opportunity to reimagine our annual Gems of the Year a…",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "The future of Obsidian plugins",
+      "summary": "Today we’re excited to launch Obsidian Community , the new directory and developer dashboard for Obsidian plugins and themes. Since the Obsidian API release in 2020, more than 4,000 plugins and themes have been created by our amazing community. Incredibly, Obsidian plugins have passed 120 million total downloads! Our goal is to make it easy and safe for anyone to build, distribute, discover, and use plugins and themes. Today’s launch is only the start of a larger set of initiatives. We’re excited to share what’s new, and what’s coming soon. Community site Developer dashboard Automated reviews…",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "requestUrl fails with ERR_SSL_CLIENT_AUTH_CERT_NEEDED when server requests an optional TLS client certificate",
+      "summary": "Problem Obsidian’s requestUrl API fails with net::ERR_SSL_CLIENT_AUTH_CERT_NEEDED when a server requests an optional TLS client certificate, even if no certificate is required to access the requested resource. The issue was encountered with the Nextcloud Sync plugin using Obsidian 1.13.7 (Electron 43.3.0). The plugin developer confirmed that this cannot be handled at the plugin level. Expected behavior requestUrl should continue the TLS connection without a client certificate if the server permits it, as other HTTP clients such as curl already do. Possible solution Electron 44 introduces impro…",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-12-11T07:36:52+00:00",
+      "url": "https://forum.obsidian.md/t/requesturl-fails-with-err-ssl-client-auth-cert-needed-when-server-requests-an-optional-tls-client-certificate/122763",
+      "image": "",
+      "author": "spi4830",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "1.15.1",
+      "summary": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-11-12T15:43:18+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Apple Watch Quick Capture、Hide Markdown syntax、Notifications API。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-12-03T21:54:19.572416+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": true,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。"
+    },
+    {
+      "category": "ai",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "summary": "",
+      "source": "Hugging Face",
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "Is insurance the answer?",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot now supports computer use in cloud sessions",
+      "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-15T15:42:40+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "Copilot Automations: easier sharing and new tools",
+      "summary": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog .",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-15T15:42:40+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "New ways to build and test with Copilot in the cloud",
+      "summary": "You can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'… The post New ways to build and test with Copilot in the cloud appeared first on The GitHub Blog .",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-15T15:42:40+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+      "summary": "Why everything in the stock market eventually ends up in a boring place... and inevitably so will AI.",
+      "source": "CNBC",
+      "published_at": "2026-12-15T12:24:43+00:00",
+      "url": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+      "summary": "Nvidia shares fell 3.1% to $123.62, their lowest close since May 2025, erasing all gains since the company announced Jensen Huang’s return as CEO.",
+      "source": "CNBC",
+      "published_at": "2026-12-15T09:10:31+00:00",
+      "url": "https://www.cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+      "source": "CNBC",
+      "published_at": "2026-12-15T15:24:59+00:00",
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+      "source": "CNBC",
+      "published_at": "2026-12-15T14:43:24+00:00",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "Apple begins shipping Mac Minis assembled in Houston",
+      "summary": "Apple says the first Mac minis \"assembled in Houston with components sourced from around the world\" are starting to ship and are expected to reach customers next week. In February, Apple said that it would produce Mac minis at the site, doubling its size, and in today's announcement, new CEO John Ternus specified \"we're proud […]",
+      "source": "The Verge",
+      "published_at": "2026-12-15T14:27:48+00:00",
+      "url": "https://www.theverge.com/tech/1056353/apple-mac-mini-assembly-houston",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "Public’s new trading platform is built around AI",
+      "summary": "The digital brokerage Public is launching the waitlist for a new trading platform with AI capabilities built in. The platform, called Public Pro, allows traders to speak to an AI assistant to pull up stocks and surface trend indicators, as well as to create custom trading tools. In an example shared by Public, traders could […]",
+      "source": "The Verge",
+      "published_at": "2026-12-15T16:03:16+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "The Dia browser is going all in on the split screen",
+      "summary": "The team at The Browser Company has been building an AI-centric browser called Dia for the last couple of years. You know what they've learned? \"I don't think anyone gives a fuck about AI,\" CEO Josh Miller says. \"And I think people hate it more than anything.\" That might sound like it puts an AI […]",
+      "source": "The Verge",
+      "published_at": "2026-12-15T15:30:00+00:00",
+      "url": "https://www.theverge.com/tech/1056331/dia-browser-splits-ai",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "Russia and Ukraine begin largest prisoner exchange of the war",
+      "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+      "source": "BBC World",
+      "published_at": "2026-12-15T15:28:02+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/58d3/live/d626e000-f89a-11f1-bf9a-b5a2f62eb40e.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "Israel and EU's top diplomats promise to repair strained relations",
+      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Bank.",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-15T14:46:47+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "UK 2030 electric vehicle sales target to be cut by government",
+      "summary": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-15T13:31:51+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b5c/live/2ebef1e0-18bc-11f1-97ba-493bedc7637b.png",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
