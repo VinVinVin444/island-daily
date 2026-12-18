@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T02:54:58.064926+00:00",
+  "ai_generated": false,
+  "machine_translated": true,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 移动版（抢先体验）",
+      "summary": "包括 Obsidian Desktop v1.16.1 之前的所有新功能和错误修复。此更新通过改进的导航栏和编辑器工具栏的选项卡切换和自定义选项改进了新的本机界面。 Android 上现已提供语音捕捉功能，并且现在可在主 + 按钮中使用捕捉功能，以便将快速笔记和语音捕捉直接添加到您保存的位置中。新增 通过手机滑动切换标签页。滑动…",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 桌面版（抢先体验）",
+      "summary": "此更新重新组织了文件和链接菜单，将可搜索的文件菜单添加到快速切换器，并允许您在注释中的查找和替换之间切换。新增功能 向快速切换器添加了可搜索的文件菜单。在文件或别名上按 →，或在打开 Native 界面的 iPhone 上向左滑动，搜索其菜单，或使用“搜索当前文件菜单”来查找打开的文件。在内部链接菜单中添加了“复制链接”，以复制保管库链接中的链接...",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 2026 年 10 月",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，我们就......",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian插件的未来",
+      "summary": "今天，我们很高兴推出Obsidian社区，这是Obsidian插件和主题的新目录和开发人员仪表板。自 2020 年 Obsidian API 发布以来，我们出色的社区已经创建了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿！我们的目标是让任何人都能轻松、安全地构建、分发、发现和使用插件和主题。今天的发布会是……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "支持 freedesktop.org 秘密服务集成",
+      "summary": "Obsidian Secret 现在仅支持适用于 Linux 的 Gnome 钱包和 KDE 钱包。许多 Linux 用户，包括我自己，都使用 KeePassXC - 来存储和管理机密。可以通过支持 freedesktop\\.org Secret Service Integration 来启用对 KeePassXC 等应用程序的支持。 1 篇帖子 - 1 名参与者 阅读完整主题",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-12-16T11:39:29+00:00",
+      "url": "https://forum.obsidian.md/t/support-freedesktop-org-secret-service-integration-for-secrets/122939",
+      "image": "",
+      "author": "Abishek_Muthian",
+      "is_recent": false
+    },
+    {
+      "category": "obsidian",
+      "title": "1.15.1",
+      "summary": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-11-12T15:43:18+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Apple Watch Quick Capture、Hide Markdown syntax、Notifications API。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-12-03T21:54:19.572416+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": true,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。"
+    },
+    {
+      "category": "ai",
+      "title": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿",
+      "summary": "",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "利用 Gemini Titanium 推进前沿网络防御",
+      "summary": "",
+      "source": "Google DeepMind",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "抱脸备忘录系列",
+      "summary": "",
+      "source": "Hugging Face",
+      "published_at": "2026-12-16T12:20:44+00:00",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "德国电信如何将对话变成联系",
+      "summary": "了解德国电信如何使用 OpenAI 模型和 Codex 将实时 AI 翻译转化为电话呼叫，从而打破语言障碍并加速创新。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot 现已在 Xcode 中全面可用",
+      "summary": "使用 Xcode 27.3，您可以直接在 Xcode 的内置编码助手中使用 GitHub Copilot，而无需安装 beta 版本的 Xcode。这种集成将 Copilot 的代理编码功能集成在一起……GitHub Copilot 现在在 Xcode 中普遍可用的帖子首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-17T01:09:56+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "企业团队现在支持多达 15,000 名成员",
+      "summary": "现在，您可以管理访问权限并将 GitHub Copilot 席位分配给更大的组，而无需将它们分散到多个企业团队中。在 GitHub Enterprise Cloud 上，默认限制从 5,00 人增加了两倍……企业团队现在支持最多 15,000 名成员的帖子首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-16T21:24:56+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "通过 REST API 将代码扫描警报分配给代理自动修复",
+      "summary": "现在，您可以使用 GitHub REST API 将同一存储库中的最多 25 个 GitHub 代码扫描警报分配给单个代理自动修复会话。这使您可以自动化与选择相同的工作流程... 通过 REST API 将代码扫描警报分配给代理自动修复一文首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-16T19:42:21+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "欧洲主要央行准备效仿美联储年底加息",
+      "summary": "市场预计英国央行和欧洲央行周四将加息 25 个基点，将关键利率分别升至 4.25% 和 2.75%。",
+      "source": "CNBC",
+      "published_at": "2026-12-17T00:01:01+00:00",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "奥兹博士错过了道德截止日期，在联邦资助公告当天出售了医院债券",
+      "summary": "奥兹一直是特朗普政府打击联邦医疗保健计划中的欺诈、浪费和滥用行为的领军人物。",
+      "source": "CNBC",
+      "published_at": "2026-12-17T01:39:29+00:00",
+      "url": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "微软和亚马逊加入特朗普自愿人工智能安全协议",
+      "summary": "亚马逊和微软与其他六家科技公司一起签署了一项白宫协议，要求建立内部人工智能安全团队、独立审计和董事会​​监督。",
+      "source": "CNBC",
+      "published_at": "2026-12-17T01:22:57+00:00",
+      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "英伟达老板黄向美国国会议员承认与外国人发生更多性接触",
+      "summary": "在黄仁勋重新担任这家人工智能巨头首席执行官几周后，可能会加强对他的审查。",
+      "source": "BBC Business",
+      "published_at": "2026-12-17T00:18:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5f2/live/afc53d00-f98d-11f1-9271-195d8410df2e.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "美国商务部长卢特尼克可能因英伟达丑闻而面临的关键问题",
+      "summary": "预计参议员们将向特朗普的亲密盟友卢特尼克施压，询问他的部门何时首次意识到英伟达的先进芯片正在进入中国。",
+      "source": "BBC Technology",
+      "published_at": "2026-12-17T02:23:09+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "据报道，大多数苹果专卖店的 Apple Vision Pro 已经售罄",
+      "summary": "据彭博社报道，几乎所有美国苹果商店都不再提供 Vision Pro 提货服务，这表明苹果可能会“缩减规模”，并将注意力转向智能眼镜。有传言称，苹果正在开发一款价格较低的 3,499 美元耳机版本，但很可能不会随时推出 [...]",
+      "source": "The Verge",
+      "published_at": "2026-12-16T20:21:56+00:00",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "即使是苹果公司也无法让“健康时代”成为一个好主意",
+      "summary": "这是 Optimizer，由 Verge 高级评论员 Victoria Song 发送的每周时事通讯，其中剖析和讨论了最新的小玩意和药水，发誓它们将改变你的生活。这是 2026 年的最后一个优化器。我们将于 1 月 8 日带着 CES 特刊回来。在此处选择加入优化器。上星期， […]",
+      "source": "The Verge",
+      "published_at": "2026-12-16T18:00:00+00:00",
+      "url": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "聘请非洲年轻人为中国玩家玩电子游戏",
+      "summary": "中国的三角洲特种部队玩家付钱给年轻的非洲玩家，让他们玩游戏中的无聊部分。",
+      "source": "BBC World",
+      "published_at": "2026-12-17T01:28:36+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/516d/live/49613700-f94a-11f1-8195-9b194497d3ab.png",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "机构称，四名联合国维和人员在叙利亚南部被以色列炮火炸死",
+      "summary": "以色列军方表示，炮火“无意中”击中戈兰高地的联合国阵地，造成尼泊尔维和人员死亡。",
+      "source": "BBC World",
+      "published_at": "2026-12-17T01:00:52+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "BBC将从新的许可费中获得多少钱？",
+      "summary": "BBC verify 着眼于政府提议的为 BBC 提供资金的新系统将如何影响 BBC 的收入。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-16T17:30:17+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cv62pypr4wryo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d02/live/3404f6f0-f970-11f1-a177-cdd300155b36.jpg",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
