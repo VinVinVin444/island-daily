@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T01:50:57.164136+00:00",
+  "ai_generated": false,
+  "machine_translated": true,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 移动版（抢先体验）",
+      "summary": "包括 Obsidian Desktop v1.16.1 之前的所有新功能和错误修复。此更新通过改进的导航栏和编辑器工具栏的选项卡切换和自定义选项改进了新的本机界面。 Android 上现已提供语音捕捉功能，并且现在可在主 + 按钮中使用捕捉功能，以便将快速笔记和语音捕捉直接添加到您保存的位置中。新增 通过手机滑动切换标签页。滑动…",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 桌面版（抢先体验）",
+      "summary": "此更新重新组织了文件和链接菜单，将可搜索的文件菜单添加到快速切换器，并允许您在注释中的查找和替换之间切换。新增功能 向快速切换器添加了可搜索的文件菜单。在文件或别名上按 →，或在打开 Native 界面的 iPhone 上向左滑动，搜索其菜单，或使用“搜索当前文件菜单”来查找打开的文件。在内部链接菜单中添加了“复制链接”，以复制保管库链接中的链接...",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 2026 年 10 月",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，我们就......",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian插件的未来",
+      "summary": "今天，我们很高兴推出Obsidian社区，这是Obsidian插件和主题的新目录和开发人员仪表板。自 2020 年 Obsidian API 发布以来，我们出色的社区已经创建了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿！我们的目标是让任何人都能轻松、安全地构建、分发、发现和使用插件和主题。今天的发布会是……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "支持 freedesktop.org 秘密服务集成",
+      "summary": "Obsidian Secret 现在仅支持适用于 Linux 的 Gnome 钱包和 KDE 钱包。许多 Linux 用户，包括我自己，都使用 KeePassXC - 来存储和管理机密。可以通过支持 freedesktop\\.org Secret Service Integration 来启用对 KeePassXC 等应用程序的支持。 1 篇帖子 - 1 名参与者 阅读完整主题",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-12-16T11:39:29+00:00",
+      "url": "https://forum.obsidian.md/t/support-freedesktop-org-secret-service-integration-for-secrets/122939",
+      "image": "",
+      "author": "Abishek_Muthian",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "1.15.1",
+      "summary": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-11-12T15:43:18+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Apple Watch Quick Capture、Hide Markdown syntax、Notifications API。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-12-03T21:54:19.572416+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": true,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。"
+    },
+    {
+      "category": "ai",
+      "title": "全球选举后报告",
+      "summary": "OpenAI 回顾了 ChatGPT 如何帮助选民在 2026 年找到可靠信息。该报告涵盖了遏制人工智能滥用和保护选举系统的努力。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "url": "https://openai.com/index/global-post-election-report",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "微调 NVIDIA Nemotron 3.5 代理模型切换决策",
+      "summary": "",
+      "source": "Hugging Face",
+      "published_at": "2026-12-17T22:51:03+00:00",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "Granite Switch 4.1.2：使用 Granite Switch 增强前沿模型",
+      "summary": "",
+      "source": "Hugging Face",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "向 Molmo 3 的 vLLM 添加分段和无文本指向",
+      "summary": "",
+      "source": "Hugging Face",
+      "published_at": "2026-12-17T19:24:18+00:00",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数",
+      "summary": "我们修复了 Copilot 使用指标中的一个错误，该错误对 Visual Studio Code 中的 Copilot 代理活动进行了两次计数。您的开发人员实际的 Copilot 使用情况没有改变。只是如何计算而已。更正了 Copilot 使用指标中的 VS Code 代理计数一文首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T00:58:37+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot 应用程序版本现已在使用指标 API 中提供",
+      "summary": "现在，您可以在每个用户 Copilot 使用指标报告中查看为每个用户记录的最新 Copilot 应用程序版本。使用指标 API 中现在提供的 GitHub Copilot 应用程序版本首先出现在 GitHub 博客 上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T00:46:43+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果",
+      "summary": "GitHub MCP 服务器现在包含一个 list_code_quality_findings 工具，因此您的 AI 代理可以在存储库中查找和分类 GitHub 代码质量结果，而无需您先查找查找数字。使用 GitHub MCP 服务器列出 GitHub 代码质量调查结果的帖子首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-17T21:38:38+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "吉姆·克莱默表示，华尔街最担心的事情并未成为现实，股市飙升",
+      "summary": "CNBC 的吉姆·克莱默 (Jim Cramer) 表示，周四的市场上涨主要是因为没有坏消息，而不是积极的事态发展。",
+      "source": "CNBC",
+      "published_at": "2026-12-17T23:15:50+00:00",
+      "url": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "美光的击败和加注还不够。是什么影响了股票以及我们对此有何看法",
+      "summary": "尽管业绩强劲，美光科技股价在盘后交易中仍下跌超过 6%。",
+      "source": "CNBC",
+      "published_at": "2026-12-18T01:48:52+00:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "美光科技的盈利表现出色，收入增长了四倍多。库存仍下跌",
+      "summary": "由于人工智能需求和内存价格上涨，美光正处于增长激增之中。",
+      "source": "CNBC",
+      "published_at": "2026-12-17T23:21:06+00:00",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "股市在经历数周的大幅下跌后反弹",
+      "summary": "此次反弹之际，标准普尔 500 指数即将抹去 2026 年的所有涨幅。",
+      "source": "NYT Business",
+      "published_at": "2026-12-17T21:13:52+00:00",
+      "url": "https://www.nytimes.com/2026/12/17/business/stock-market-tech-ai.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "卢特尼克在激烈的听证会上否认对英伟达芯片走私的指责，面临辞职的呼声",
+      "summary": "美国商务部长表示，参议员们引用了“假新闻”，而一名共和党人则告诉他：“你正在伤害你的国家。”",
+      "source": "BBC Technology",
+      "published_at": "2026-12-17T23:22:33+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e7a/live/e6a0d660-fa3f-11f1-9bf3-3358e77b22d3.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "Googlebooks 正在建立一个新的应用程序实验室来运行 Linux 应用程序",
+      "summary": "Googlebooks 刚刚获得了新 Apps Lab 功能的早期预览，该功能允许您在自己的窗口中与本机 Android 应用程序一起运行 Linux 应用程序，而不是通过终端应用程序。当我们今年早些时候测试几本 Googlebook 时，我发现在终端应用程序中运行 Linux 应用程序很笨拙且缓慢。应用实验室 [...]",
+      "source": "The Verge",
+      "published_at": "2026-12-17T22:00:03+00:00",
+      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "国会发现了一个比黄仁勋更让他们生气的人",
+      "summary": "商务部长霍华德·卢特尼克以“LFG”能量面对持怀疑态度且常常公开表示轻蔑的两党参议员小组。但在三个多小时内，他试图将英伟达先进芯片涉嫌走私到中国的责任推卸给中国，但大部分都以失败告终。两党参议员都质疑他是否适合这份工作，[...]",
+      "source": "The Verge",
+      "published_at": "2026-12-17T21:56:23+00:00",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "报纸：“同行秀的结束”和“国王主宰首相”",
+      "summary": "周五的大部分报纸都关注国王对政府更换上议院提案的回应。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-18T00:59:19+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cq9vww0y23lwo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1317/live/ba735660-fa73-11f1-83aa-1be806eb3ef7.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "警方派往西班牙极右翼 Vox 党总部进行欧盟欺诈调查",
+      "summary": "与此同时，Vox 仍在就作为初级合作伙伴组建潜在的联合政府进行谈判。",
+      "source": "BBC World",
+      "published_at": "2026-12-17T22:13:02+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32eb/live/a7f8fad0-fa3c-11f1-b462-6bbda1ac84cb.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "马哈茂德表示驱逐计划与卢旺达计划“完全不同”",
+      "summary": "政府的目标是驱逐无法被驱逐回原籍国的外国罪犯。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-17T18:43:37+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/870d/live/4302f430-fa2f-11f1-89f2-4ff09550d950.png",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
