@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T01:46:23.126191+00:00",
+  "ai_generated": false,
+  "machine_translated": false,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 Mobile (Early access)",
+      "summary": "Includes all new features and bug fixes up to Obsidian Desktop v1.16.1 . This update improves the new native interface with revamped tab switching and customization options for the navigation bar and editor toolbar. Voice capture is now available on Android, and capture is now available in the primary + button, for quick notes and voice capture added directly to your saved Locations. New Added switching tabs by swiping on phones. Swipe sideways along the bar at the bottom of the screen to move to the next or previous tab. Added Settings → Interface → Navigation to choose and reorder the button…",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 Desktop (Early access)",
+      "summary": "This update reorganizes file and link menus, adds searchable file menus to the Quick switcher , and lets you switch between find and replace in a note. New Added searchable file menus to the Quick switcher . Press → on a file or alias, or swipe left on it on iPhone with Native interface on, to search its menu, or use “Search current file menu” for the open file. Added “Copy link” to internal link menus to copy a link in your vault’s link format. Improvements Menus File and link menus across the app now group related actions together and put common commands within easier reach. File actions in…",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian October 2026",
+      "summary": "O_O is back! Every October, the Obsidian community turns “I should make that” into “I made that!” Whether you’ve been tinkering with a plugin, theme, vault, guide, or video, this is your month to finish it and share it. This year the Obsidian team will also be working on our own project, a new survey we’re calling State of Obsidian . Take the State of Obsidian survey In May, we launched the new Obsidian Community , and since then the number of plugins and themes has more than doubled to over 8,000 projects! We thought this would be a great opportunity to reimagine our annual Gems of the Year a…",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "The future of Obsidian plugins",
+      "summary": "Today we’re excited to launch Obsidian Community , the new directory and developer dashboard for Obsidian plugins and themes. Since the Obsidian API release in 2020, more than 4,000 plugins and themes have been created by our amazing community. Incredibly, Obsidian plugins have passed 120 million total downloads! Our goal is to make it easy and safe for anyone to build, distribute, discover, and use plugins and themes. Today’s launch is only the start of a larger set of initiatives. We’re excited to share what’s new, and what’s coming soon. Community site Developer dashboard Automated reviews…",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "requestUrl fails with ERR_SSL_CLIENT_AUTH_CERT_NEEDED when server requests an optional TLS client certificate",
+      "summary": "Problem Obsidian’s requestUrl API fails with net::ERR_SSL_CLIENT_AUTH_CERT_NEEDED when a server requests an optional TLS client certificate, even if no certificate is required to access the requested resource. The issue was encountered with the Nextcloud Sync plugin using Obsidian 1.13.7 (Electron 43.3.0). The plugin developer confirmed that this cannot be handled at the plugin level. Expected behavior requestUrl should continue the TLS connection without a client certificate if the server permits it, as other HTTP clients such as curl already do. Possible solution Electron 44 introduces impro…",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-12-11T07:36:52+00:00",
+      "url": "https://forum.obsidian.md/t/requesturl-fails-with-err-ssl-client-auth-cert-needed-when-server-requests-an-optional-tls-client-certificate/122763",
+      "image": "",
+      "author": "spi4830",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "1.15.1",
+      "summary": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-11-12T15:43:18+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Apple Watch Quick Capture、Hide Markdown syntax、Notifications API。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-12-03T21:54:19.572416+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": true,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。"
+    },
+    {
+      "category": "ai",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "ai",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "summary": "",
+      "source": "Hugging Face",
+      "published_at": "2026-12-18T05:00:13+00:00",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T19:18:01+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog .",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T19:13:01+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "Gemini Helium in GitHub Copilot",
+      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T18:58:43+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
+      "summary": "Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates — and investor worries about A.I. — could derail a rally.",
+      "source": "NYT Business",
+      "published_at": "2026-12-18T21:26:27+00:00",
+      "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
+      "source": "CNBC",
+      "published_at": "2026-12-18T19:54:20+00:00",
+      "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+      "summary": "The central bank's famous \"dot plot\" faces an uncertain future.",
+      "source": "CNBC",
+      "published_at": "2026-12-18T17:11:02+00:00",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
+      "summary": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
+      "source": "NYT Business",
+      "published_at": "2026-12-18T15:40:40+00:00",
+      "url": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
+      "image": "https://static01.nyt.com/images/2026/12/17/business/00biz-icahn-trouble/00biz-icahn-trouble-mediumSquareAt3X.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at […]",
+      "source": "The Verge",
+      "published_at": "2026-12-18T23:04:08+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
+      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Android Authority. The most notable upgrade is that the 11A […]",
+      "source": "The Verge",
+      "published_at": "2026-12-18T14:18:28+00:00",
+      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option […]",
+      "source": "The Verge",
+      "published_at": "2026-12-18T23:47:42+00:00",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "Government publishes data on foreign national convictions after legal challenge",
+      "summary": "The department warned the data has \"considerable limitations\" and should not be used to compare offending rates between nationalities.",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-18T19:55:04+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b5f/live/dcae8210-fafd-11f1-ab45-c5c33df3b5a5.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "The Papers: 'Museum state' and 'In the bleak Mid-Windsor'",
+      "summary": "The government's House of Lords plan and the Royals feature prominently in Saturday's papers.",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-19T01:28:59+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy9y7edjlvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b14e/live/e8a8c460-fb3c-11f1-83aa-1be806eb3ef7.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "source": "BBC World",
+      "published_at": "2026-12-18T21:45:15+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
