@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T01:40:17.602115+00:00",
+  "ai_generated": false,
+  "machine_translated": true,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 移动版（抢先体验）",
+      "summary": "包括 Obsidian Desktop v1.16.1 之前的所有新功能和错误修复。此更新通过改进的导航栏和编辑器工具栏的选项卡切换和自定义选项改进了新的本机界面。 Android 上现已提供语音捕捉功能，并且现在可在主 + 按钮中使用捕捉功能，以便将快速笔记和语音捕捉直接添加到您保存的位置中。新增 通过手机滑动切换标签页。滑动…",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-mobile-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16.1 桌面版（抢先体验）",
+      "summary": "此更新重新组织了文件和链接菜单，将可搜索的文件菜单添加到快速切换器，并允许您在注释中的查找和替换之间切换。新增功能 向快速切换器添加了可搜索的文件菜单。在文件或别名上按 →，或在打开 Native 界面的 iPhone 上向左滑动，搜索其菜单，或使用“搜索当前文件菜单”来查找打开的文件。在内部链接菜单中添加了“复制链接”，以复制保管库链接中的链接...",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-09-desktop-v1.16.1/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 2026 年 10 月",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，新的……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian插件的未来",
+      "summary": "今天，我们很高兴推出Obsidian社区，这是Obsidian插件和主题的新目录和开发人员仪表板。自 2020 年 Obsidian API 发布以来，我们出色的社区已经创建了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿！我们的目标是让任何人都能轻松、安全地构建、分发、发现和使用插件和主题。今天的发布会是……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "当服务器请求可选的 TLS 客户端证书时，requestUrl 失败并显示 ERR_SSL_CLIENT_AUTH_CERT_NEEDED",
+      "summary": "问题 当服务器请求可选的 TLS 客户端证书时，即使不需要证书即可访问所请求的资源，Obsidian 的 requestUrl API 也会失败并显示 net::ERR_SSL_CLIENT_AUTH_CERT_NEEDED。使用 Obsidian 1.13.7 (Electron 43.3.0) 的 Nextcloud Sync 插件遇到了该问题。插件开发人员确认这无法在插件级别处理。预期行为 requestUrl 应继续 TLS...",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-12-11T07:36:52+00:00",
+      "url": "https://forum.obsidian.md/t/requesturl-fails-with-err-ssl-client-auth-cert-needed-when-server-requests-an-optional-tls-client-certificate/122763",
+      "image": "",
+      "author": "spi4830",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "1.15.1",
+      "summary": "https://obsidian.md/changelog/2026-11-12-desktop-v1.15.1/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-11-12T15:43:18+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.15.1",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Apple Watch Quick Capture、Hide Markdown syntax、Notifications API。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-12-03T21:54:19.572416+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": true,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。"
+    },
+    {
+      "category": "ai",
+      "title": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
+      "summary": "OpenAI 衡量人工智能研究中的人类监督，跟踪 Codex 在设计实验时做出的决策以及研究人员识别这些决策的频率。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "PerfectTed 正在让人工智能成为每个人的优势",
+      "summary": "了解 PerfectTed 如何使用 ChatGPT、Codex 和 OpenAI API 来释放创造力、自动化工作流程并帮助其团队扩大全球抹茶品牌的规模。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "我们如何在 ChatGPT 中构建智能 UI",
+      "summary": "了解 OpenAI 如何使用新的响应格式、服务器端编译器、客户端运行时和平台本机渲染器在 ChatGPT 中构建智能 UI。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "推出具有全双工视频的 GPT-Live-1.2",
+      "summary": "GPT-Live-1.2 为 ChatGPT 和 OpenAI API 带来了全双工视频。它可以在实时聆听和回复您的同时查看您分享的内容。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Copilot 模型已于 2026 年 12 月 18 日弃用",
+      "summary": "截至今天，即 2026 年 12 月 18 日，我们已在所有 GitHub Copilot 体验（包括 Copilot 聊天、内联编辑、询问和代理模式以及代码完成）中弃用了以下模型。于 2026 年 12 月 18 日弃用的 GitHub Copilot 模型一文首先出现在 GitHub 博客 上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T19:18:01+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "GitHub Apps 现在信任 Actions 工作流程作为凭证",
+      "summary": "作为我们不断加强 GitHub Actions 安全性努力的一部分，GitHub Apps 引入了对 GitHub Actions 工作流程的工作负载联合支持，现已推出公共预览版。受信任的工作流程可以... GitHub Apps 现在信任 Actions 工作流程作为凭据的帖子首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T19:13:01+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "更正了 Copilot 使用指标中的 VS Code 代理计数",
+      "summary": "我们修复了 Copilot 使用指标中的一个错误，该错误对 Visual Studio Code 中的 Copilot 代理活动进行了两次计数。您的开发人员实际的 Copilot 使用情况没有改变。只是如何计算而已。更正了 Copilot 使用指标中的 VS Code 代理计数一文首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-18T00:58:37+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "market",
+      "title": "忽略死亡交叉和其他废话——市场弹性的迹象无处不在",
+      "summary": "技术指标有无意义的，也有有意义的。",
+      "source": "CNBC",
+      "published_at": "2026-12-20T23:45:53+00:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "跑鞋正在蓬勃发展。华尔街不卖",
+      "summary": "跑步一直是鞋类行业的一大亮点，但今年一些看到该类别增长的公司的股票却表现滞后。",
+      "source": "CNBC",
+      "published_at": "2026-12-20T13:00:01+00:00",
+      "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "今年的股息投资击败了标准普尔 500 指数。这是您 2027 年的收入购物清单",
+      "summary": "派息股票可以提供强劲的回报和稳定的投资组合收入，以缓冲市场波动。",
+      "source": "CNBC",
+      "published_at": "2026-12-20T12:45:45+00:00",
+      "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "参议院在英伟达丑闻中批准人工智能芯片出口管制法案，并将其发送给众议院",
+      "summary": "该法案包括备受关注的《人工智能监管法案》、《芯片安全法案》和《匹配法案》中的内容",
+      "source": "CNBC",
+      "published_at": "2026-12-20T20:06:14+00:00",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "Sonos 原装 Ace 耳机超值优惠，立减 120 美元",
+      "summary": "您可以买到的最好的 Sonos 耳机是 449 美元的 Ace Ultra。它们具有出色的音质和改进的降噪功能，但其最突出的功能是 Wi-Fi 音频流。他们能够通过 Wi-Fi 从大多数 Sonos 扬声器中提取音频，这是他们相对于原始 Ace 的最大吸引力，而原始 Ace 仅限于作为可选来源 [...]",
+      "source": "The Verge",
+      "published_at": "2026-12-20T14:00:00+00:00",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "The Verge 2026 年节日礼物指南",
+      "summary": "送礼不仅仅是在确定的支出限额内获得一些实实在在的东西。这是一种爱的表达，是一种向别人展示你对他们有多了解的方式。但这并不意味着您必须自己完成这一切。有时，您只需要朝正确的方向推动即可让事情顺利进行。 […]",
+      "source": "The Verge",
+      "published_at": "2026-12-20T18:00:00+00:00",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "美国正在加剧汽车依赖",
+      "summary": "这是《The Stepback》，一份每周简讯，详细介绍了科技界的一个重要故事。有关汽车拥有成本的更多信息，请关注 Andrew J. Hawkins。 《Stepback》将于东部时间周日上午 8 点到达我们订阅者的收件箱。在此处选择加入“后退”。 Stepback 将于下周日休息 [...]",
+      "source": "The Verge",
+      "published_at": "2026-12-20T13:00:00+00:00",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "10 号人士表示，必须停止反对君王计划的简报",
+      "summary": "在一位不愿透露姓名的政府消息人士批评君主后，保守党呼吁进行调查。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-20T19:08:49+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9cc8/live/56e765f0-fbf9-11f1-bd0a-d3140ebbd999.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "真主党支持者在贝鲁特抗议与黎巴嫩政府的对峙",
+      "summary": "法新社援引未透露姓名的安全消息人士的话报道称，超过 15 万真主党支持者参加了抗议活动。",
+      "source": "BBC World",
+      "published_at": "2026-12-20T16:23:27+00:00",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a9c1/live/af438ed0-fc8b-11f1-83aa-1be806eb3ef7.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "万斯在保守派会议上遭到嘘声，向质问者大声喊叫",
+      "summary": "当人群中的抗议者高喊反对伊朗战争的口号时，副总统猛烈抨击了“咬脚踝的人”。",
+      "source": "BBC World",
+      "published_at": "2026-12-20T15:29:13+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
