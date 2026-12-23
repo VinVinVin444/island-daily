@@ -1,12 +1,10 @@
 {
-  "hash": "be5ac8d595c3085fd0f358ebb6f57e9d4c50acad2b2a401e68c2014651f137ea",
+  "hash": "eba284c933b0058e9f56e5b6f6a657b61ad31d960f44f62b7ecca2c994a063cb",
   "sections": {
     "active": [
-      "Android Quick Capture",
       "Background Sync on mobile",
-      "Date picker",
       "MCP",
-      "Native interface for mobile",
+      "Native interface for iPad",
       "Obsidian for Work"
     ],
     "planned": [
@@ -23,9 +21,9 @@
   "article": {
     "category": "obsidian",
     "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
-    "summary": "正在进行：Android Quick Capture、Background Sync on mobile、Date picker、MCP、Native interface for mobile；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Apple Watch Quick Capture、Hide Markdown syntax、Notifications API。",
+    "summary": "正在进行：Background Sync on mobile、MCP、Native interface for iPad、Obsidian for Work；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Native interface for iPad。 移出旧列表：Android Quick Capture、Date picker、Native interface for mobile。",
     "source": "Obsidian 官方路线图（自动观察）",
-    "published_at": "2026-12-03T21:54:19.572416+00:00",
+    "published_at": "2026-12-23T02:59:09.205276+00:00",
     "date_kind": "observed",
     "url": "https://obsidian.md/roadmap/",
     "image": ""
