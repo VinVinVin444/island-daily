@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T02:59:09.205276+00:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T02:57:58.963800+00:00",
   "ai_generated": false,
   "machine_translated": true,
   "translation_complete": false,
@@ -8,8 +8,8 @@
   "items": [
     {
       "category": "obsidian",
-      "title": "Obsidian 1.16 移动版（公开）",
-      "summary": "包含截至 Obsidian Desktop v1.16.2 的所有新功能和错误修复。本次更新推出了原生移动界面、格式化键盘和 Markdown Gamepad、内置扫描和绘图功能、Android 上的快速捕捉和语音捕捉功能、可自定义的导航和编辑器工具栏，以及对 iPhone Duo 的支持。原生界面iOS 和 Android 12+ 手机上的 Obsidian 现在使用原生按钮、菜单、警报、工作表、通知和搜索……",
+      "title": "Obsidian 1.16 移动版（公共）",
+      "summary": "包括 Obsidian Desktop v1.16.2 之前的所有新功能和错误修复。此更新引入了本机移动界面、格式化键盘和 Markdown 游戏手柄、内置扫描和绘图、Android 上的快速捕获和语音捕获、可自定义的导航和编辑器工具栏以及对 iPhone Duo 的支持。 iOS 和 Android 12+ 手机上的本机界面 Obsidian 现在使用本机按钮、菜单、警报、工作表、通知和搜索……",
       "source": "Obsidian 官方更新日志",
       "published_at": "2026-12-22T00:00:00+00:00",
       "url": "https://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/",
@@ -18,8 +18,8 @@
     },
     {
       "category": "obsidian",
-      "title": "Obsidian 1.16 桌面版（公开版）",
-      "summary": "本次更新推出了带有格式设置的日期和时间选择器、新笔记的默认模板、标签重命名功能、经过重新组织的“文件”和“链接”菜单，以及更快的启动速度。日期选择器和格式设置日期和时间属性现在具有与您的主题相匹配的日历和时间选择器。以您选择的格式输入日期，或从日历和时间列表中选择。在“设置”中选择“日期格式”、“一周的第一天”、“24 小时制”和“数字”……",
+      "title": "Obsidian 1.16 桌面版（公共）",
+      "summary": "此更新引入了带有格式设置的日期和时间选择器、新笔记的默认模板、标签重命名、重新组织的文件和链接菜单以及更快的启动。日期选择器和格式设置 日期和时间属性现在有一个遵循您的主题的日历和时间选择器。以您选择的格式输入日期，或从日历和时间列表中选择。在设置中选择日期格式、一周的第一天、24 小时时间和数字...",
       "source": "Obsidian 官方更新日志",
       "published_at": "2026-12-22T00:00:00+00:00",
       "url": "https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/",
@@ -28,8 +28,8 @@
     },
     {
       "category": "obsidian",
-      "title": "2026年10月Obsidian",
-      "summary": "O_O 又回来了！每年 10 月，Obsidian 社区都会将“我应该做这个”变成“我做成了！” 无论您一直在捣鼓的是插件、主题、知识库、指南还是视频，这个月就是您完成并分享成果的时候。今年，Obsidian 团队还将开展自己的项目，这是一项名为“Obsidian 现状”的新调查。参与《Obsidian 现状》调查5 月份，我们推出了全新的 Obsidian 社区，此后，nu……",
+      "title": "Obsidian 2026 年 10 月",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，我们就......",
       "source": "Obsidian 官方博客",
       "published_at": "2026-10-01T00:00:00+00:00",
       "url": "https://obsidian.md/blog/2026-obsidian-october/",
@@ -39,8 +39,8 @@
     },
     {
       "category": "obsidian",
-      "title": "Obsidian 插件的未来",
-      "summary": "今天，我们很高兴推出 Obsidian 社区，这是 Obsidian 插件和主题的新目录和开发者仪表板。自 2020 年 Obsidian API 发布以来，我们优秀的社区已经创作了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿次！我们的目标是让任何人都能轻松安全地构建、分发、发现和使用插件和主题。今天的发布是……",
+      "title": "Obsidian插件的未来",
+      "summary": "今天，我们很高兴推出Obsidian社区，这是Obsidian插件和主题的新目录和开发人员仪表板。自 2020 年 Obsidian API 发布以来，我们出色的社区已经创建了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿！我们的目标是让任何人都能轻松、安全地构建、分发、发现和使用插件和主题。今天的发布会是……",
       "source": "Obsidian 官方博客",
       "published_at": "2026-05-12T00:00:00+00:00",
       "url": "https://obsidian.md/blog/future-of-plugins/",
@@ -50,13 +50,13 @@
     },
     {
       "category": "obsidian",
-      "title": "[无法访问 Discord] 社区插件“Motes Plus”（motes-plus）需要管理员代码仓库覆盖",
-      "summary": "版主须知：我之前的主题（#122934）被转换为个人消息，并重定向至Discord。很遗憾，由于我所在地区的网络限制，我无法访问Discord，因此无法在那里发帖。由于之前的主题现在已成为只有一位版主可见的私信，因此我在此发帖询问谁可以处理此事，或者可以通过哪些非Discord渠道联系社区目录管理员。请勿……",
+      "title": "Plugin.loadData() 隐藏失败的读取，因此插件会使用默认值覆盖用户保存的设置",
+      "summary": "Plugin.loadData() 隐藏失败的读取，因此插件会用默认值覆盖用户保存的设置。读取用户设置失败绝不能看起来像“该用户没有设置”，在 Obsidian 的 API 中确实如此。现在发生了什么 loadData() 的文档承诺“设置数据，如果尚未保存数据则为 null”。它没有提到其他结果。该代码还做了其他事情。 loadData() 通过 Vault.readJson ，其中......",
       "source": "Obsidian 开发者论坛·社区讨论",
-      "published_at": "2026-12-22T01:33:55+00:00",
-      "url": "https://forum.obsidian.md/t/cannot-access-discord-community-plugin-motes-plus-motes-plus-needs-admin-repository-override/123155",
+      "published_at": "2026-12-23T20:17:27+00:00",
+      "url": "https://forum.obsidian.md/t/plugin-loaddata-hides-failed-reads-so-plugins-overwrite-users-saved-settings-with-defaults/123249",
       "image": "",
-      "author": "Jislior",
+      "author": "Tamako",
       "is_recent": false
     },
     {
@@ -68,7 +68,7 @@
       "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.16.2",
       "image": "",
       "author": "lishid",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "obsidian",
@@ -84,172 +84,172 @@
     },
     {
       "category": "ai",
-      "title": "面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能",
-      "summary": "探索搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT：更强大的金融推理能力、更出色的金融搜索功能、公司筛选工具以及更丰富的金融数据。",
+      "title": "另一台机器的十四行诗",
+      "summary": "OpenAI 研究人工智能代理团队中意想不到的创造性和社交行为，并探索其对协调和控制的影响。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
+      "summary": "使用 GPT-6.3 Astra 探索新的金融服务 ChatGPT：更强大的财务推理、改进的财务搜索、公司筛选工具和扩展的财务数据。",
       "source": "OpenAI 官方",
       "published_at": "2026-12-22T19:00:00+00:00",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
       "image": "",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "ai",
-      "title": "关于OpenAI安全案例处理方法的最新消息",
-      "summary": "OpenAI 使用安全论证来决定何时开始或暂停训练运行。我们解释了团队如何评估对齐、遏制和监控。",
+      "title": "动画世界",
+      "summary": "更深入地预览艺术家如何使用 AI 来创建和完善完全可编辑的动画。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "url": "https://openai.com/index/animating-worlds",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI 安全案例方法的更新",
+      "summary": "OpenAI 使用安全案例来决定何时开始或暂停训练运行。我们解释团队如何评估一致性、遏制和监控。",
       "source": "OpenAI 官方",
       "published_at": "2026-12-22T12:00:00+00:00",
       "url": "https://openai.com/index/openai-safety-cases-update",
-      "image": "",
-      "is_recent": false
-    },
-    {
-      "category": "ai",
-      "title": "为AI代理提供实时安全监督",
-      "summary": "对 Google DeepMind 内置安全监督代理的早期评估。",
-      "source": "Google DeepMind",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "image": "",
-      "is_recent": false
-    },
-    {
-      "category": "ai",
-      "title": "在加拿大开设 OpenAI 办事处",
-      "summary": "OpenAI 即将在多伦多开设办事处，并将在当地招聘。了解加拿大公司如何使用人工智能来管理库存和审核财务文件。",
-      "source": "OpenAI 官方",
-      "published_at": "2026-12-22T00:00:00+00:00",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
       "image": "",
       "is_recent": true
     },
     {
       "category": "dev",
-      "title": "“密钥扫描”功能为 Confluent 添加了检测器",
-      "summary": "本次更新扩展了秘密扫描的检测范围：这篇文章《秘密扫描新增了Confluent检测器》最初发布在GitHub博客上。",
+      "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器",
+      "summary": "此更新扩大了秘密扫描的检测范围：秘密扫描添加了 CrowdStrike 和 GoDaddy 检测器的帖子首先出现在 GitHub 博客 上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-23T18:35:45+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "超越预填充解码：通过 TEPD 分解扩展开放权重多模式 LLM",
+      "summary": "标准的预填充解码分解不足以为大规模的多模式法学硕士提供服务。以下是我们如何分解分词器和视觉编码器，以实现更高效的路由和更大的吞吐量。",
+      "source": "Cloudflare Blog",
+      "published_at": "2026-12-23T20:11:04+00:00",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HRKC25689X276V1CN1VY.png",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "秘密扫描增加了 Confluence 检测器",
+      "summary": "此更新扩大了秘密扫描的检测范围：秘密扫描添加了 Confluence 检测器的帖子首先出现在 GitHub 博客 上。",
       "source": "GitHub Changelog",
       "published_at": "2026-12-22T17:07:53+00:00",
       "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
       "image": "",
-      "is_recent": false
-    },
-    {
-      "category": "dev",
-      "title": "公共监控功能可针对通用模式添加提醒",
-      "summary": "在您所在企业的“公开监控”视图中，您现在可以看到与特定提供商无关的密钥（例如私钥和数据库连接字符串）的警报。“公共监控新增了针对通用模式的警报”一文最初发布在GitHub博客上。",
-      "source": "GitHub Changelog",
-      "published_at": "2026-12-22T17:03:34+00:00",
-      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns/",
-      "image": "",
-      "is_recent": false
-    },
-    {
-      "category": "dev",
-      "title": "如果您的数据分析代理能够在请求之间学习，会怎么样？",
-      "summary": "这是迈向自我改进型分析代理的第一步。博文《如果您的数据分析代理能够在请求之间进行学习，会怎么样？》最初发布在The GitHub Blog上。",
-      "source": "GitHub Blog",
-      "published_at": "2026-12-22T16:00:00+00:00",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "image": "",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "market",
-      "title": "Jim Cramer 为投资者指出了 5 个应避免的股市“禁飞区”",
-      "summary": "CNBC 的吉姆·克莱默 (Jim Cramer) 指出了股市的五个“禁飞区”：运动休闲、博彩、折扣零售商、数据中心建设商和包装食品。",
+      "title": "Altimeter 的郭士纳在股价“便宜到不容忽视”后重新买入 Nvidia 和 CoreWeave",
+      "summary": "布拉德·格斯特纳 (Brad Gerstner) 在 5 月份削减了公司在人工智能领域的投资后，表示 Nvidia 和 CoreWeave 的大幅抛售使得这些股票变得便宜。",
       "source": "CNBC",
-      "published_at": "2026-12-22T23:12:44+00:00",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+      "published_at": "2026-12-23T21:37:12+00:00",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
       "image": "",
       "is_recent": false
     },
     {
       "category": "market",
-      "title": "芯片出口法案可能重塑贸易格局并面临报复风险",
-      "summary": "国会批准对人工智能芯片实施管制，导致全球半导体股下跌，并招致中国和一些盟国的批评。",
-      "source": "NYT Business",
-      "published_at": "2026-12-23T01:11:17+00:00",
-      "url": "https://www.nytimes.com/2026/12/22/business/economy/chip-export-trade-markets-retaliation.html",
-      "image": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-trump-chips-01-plzw/22dc-trump-chips-01-plzw-mediumSquareAt3X.jpg",
-      "is_recent": false
-    },
-    {
-      "category": "market",
-      "title": "Jim Cramer 表示，这 5 只股票将成为送给孩子的绝佳圣诞礼物",
-      "summary": "CNBC的吉姆·克莱默（Jim Cramer）推荐了五只适合在今年圣诞节为您的孩子买入并持有多年的股票：SpaceX、Anthropic、礼来（Eli Lilly）、亚马逊（Amazon）和苹果（Apple）。",
+      "title": "通胀持续高企，10年期国债收益率升至5.02%",
+      "summary": "投资者评估了美联储首选的通胀指标，该指标的结果比预期更热。",
       "source": "CNBC",
-      "published_at": "2026-12-22T23:56:51+00:00",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "published_at": "2026-12-23T21:10:57+00:00",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
       "image": "",
       "is_recent": false
     },
     {
       "category": "market",
-      "title": "这只英伟达ETF本季度上涨了约40%。在入市之前三思而后行",
-      "summary": "做空这家芯片巨头的反向ETF在第四季度大涨，但它们并不是长期投资者的最佳基金。",
+      "title": "高盛一度炙手可热的股票已经降温。什么可能推动 2027 年的反弹",
+      "summary": "高盛最好的日子并不一定已经过去。以下是该银行在新的一年里需要采取的措施来重振股价。",
       "source": "CNBC",
-      "published_at": "2026-12-22T23:24:32+00:00",
-      "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+      "published_at": "2026-12-23T20:23:56+00:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "汤姆·李 (Tom Lee) 捍卫 Bitmine 1.88 亿美元的薪酬方案，因为股票和以太坊遭受了巨大损失",
+      "summary": "比特币今年下跌了约 51%，而以太币则下跌了 48%。",
+      "source": "CNBC",
+      "published_at": "2026-12-24T00:40:47+00:00",
+      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
       "image": "",
       "is_recent": false
     },
     {
       "category": "digital",
-      "title": "为什么电视价格跑赢通胀",
-      "summary": "当大多数商品都在涨价时，电视却变得更物有所值了。这是为什么呢？",
-      "source": "BBC Technology",
-      "published_at": "2026-12-23T00:01:37+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
-      "is_recent": false
-    },
-    {
-      "category": "digital",
-      "title": "科技生活",
-      "summary": "一个虚构的场景测试国际专家如何应对人工智能紧急情况。",
-      "source": "BBC Technology",
-      "published_at": "2026-12-22T22:30:00+00:00",
-      "url": "https://www.bbc.co.uk/sounds/play/w3ct8jz1?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pvq8jh.jpg",
-      "is_recent": false
-    },
-    {
-      "category": "digital",
-      "title": "数学家们要求OpenAI出示收据",
-      "summary": "OpenAI 和 Anthropic 声称已经解决了世界上一些最重大的数学问题。但他们似乎不愿意遵守该领域的基本规则——“展示你的工作成果”，这是任何严肃的从业者都应该知道的基本步骤，甚至似乎连正式宣布他们的发现都放弃了（最新的……）",
+      "title": "SpaceX 表示，它故意放慢了乌克兰境内的 Starlink 速度，“以防止滥用”",
+      "summary": "SpaceX 没有回答到底是埃隆·马斯克在推特上说“真理是战争中的第一个受害者”，还是唐纳德·特朗普呼吁改变星链在乌克兰的运作方式，但它对 10 月份的减速导致了与快速移动设备的连接受到限制，以及是如何限制的，提供了一些澄清。它的帖子解释了商业[...]",
       "source": "The Verge",
-      "published_at": "2026-12-22T19:43:10+00:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "published_at": "2026-12-23T21:40:44+00:00",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "马斯克旗下 SpaceX 表示，因无人机使用而限制乌克兰境内的 Starlink",
+      "summary": "该公司在一份声明中声称乌克兰参与了“广泛的”未经授权的无人机活动，从而证明了其决定的合理性。",
+      "source": "BBC Technology",
+      "published_at": "2026-12-23T23:54:02+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "朋友的 AI 吊坠现在每月 999 美元",
+      "summary": "考虑到人工智能可穿戴设备及其订阅服务的小众吸引力，其价格并不便宜，但 Friend——这家初创公司因在纽约地铁各处张贴 11,000 个广告来推销其人工智能陪伴吊坠而闻名——正在为昂贵的设备设定新的标准。根据 […]，《Friend》现在已被重新设计为“更加优质的体验”。",
+      "source": "The Verge",
+      "published_at": "2026-12-23T14:03:21+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
       "image": "",
       "is_recent": false
     },
     {
       "category": "world",
-      "title": "空袭造成17人死亡，胡塞武装与也门政府相互指责",
-      "summary": "胡塞武装称，沙特飞机轰炸了一处平民营地，但政府称，该地区被胡塞武装的弹道导弹击中。",
-      "source": "BBC World",
-      "published_at": "2026-12-22T17:11:51+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b897/live/9c697230-fe24-11f1-857b-116d6e26972c.jpg",
-      "is_recent": false
-    },
-    {
-      "category": "world",
-      "title": "特朗普在与艾森科特会晤后表示，目前没有对伊朗采取进一步军事行动的计划",
-      "summary": "在新任以色列总理与美国总统的首次会晤中，他称特朗普为“以色列最好的朋友”。",
+      "title": "乌克兰和俄罗斯之间为期两天的圣诞节停火开始",
+      "summary": "乌克兰人希望自春季以来的首次全国休战能够在又一年的战争结束时带来一些缓解。",
       "source": "BBC Top Stories",
-      "published_at": "2026-12-23T02:16:02+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
+      "published_at": "2026-12-24T01:04:46+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
       "is_recent": false
     },
     {
       "category": "world",
-      "title": "以色列新任总理艾森科特首次会晤特朗普，伊朗问题是首要议程",
-      "summary": "以色列新任总理飞往佛罗里达州，此行将为他与唐纳德·特朗普的关系定下基调。",
+      "title": "中美同意将贸易休战期延长六个月",
+      "summary": "此举正值特朗普考虑收紧美国芯片限制之际，此举遭到北京方面的批评。",
       "source": "BBC World",
-      "published_at": "2026-12-22T22:17:03+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
+      "published_at": "2026-12-24T00:39:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "英国 150 多个国防站点实施无人机限制",
+      "summary": "空域限制是在近几个月军事基地发生一系列引人注目的事件之后进行的。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-24T00:00:08+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
       "is_recent": false
     }
   ],
