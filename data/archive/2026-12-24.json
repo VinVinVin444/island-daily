@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T02:57:58.963800+00:00",
+  "ai_generated": false,
+  "machine_translated": true,
+  "translation_complete": false,
+  "demo": false,
+  "items": [
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16 移动版（公共）",
+      "summary": "包括 Obsidian Desktop v1.16.2 之前的所有新功能和错误修复。此更新引入了本机移动界面、格式化键盘和 Markdown 游戏手柄、内置扫描和绘图、Android 上的快速捕获和语音捕获、可自定义的导航和编辑器工具栏以及对 iPhone Duo 的支持。 iOS 和 Android 12+ 手机上的本机界面 Obsidian 现在使用本机按钮、菜单、警报、工作表、通知和搜索……",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 1.16 桌面版（公共）",
+      "summary": "此更新引入了带有格式设置的日期和时间选择器、新笔记的默认模板、标签重命名、重新组织的文件和链接菜单以及更快的启动。日期选择器和格式设置 日期和时间属性现在有一个遵循您的主题的日历和时间选择器。以您选择的格式输入日期，或从日历和时间列表中选择。在设置中选择日期格式、一周的第一天、24 小时时间和数字...",
+      "source": "Obsidian 官方更新日志",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "url": "https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 2026 年 10 月",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，我们就......",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-10-01T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/2026-obsidian-october/",
+      "image": "",
+      "author": "silver",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian插件的未来",
+      "summary": "今天，我们很高兴推出Obsidian社区，这是Obsidian插件和主题的新目录和开发人员仪表板。自 2020 年 Obsidian API 发布以来，我们出色的社区已经创建了 4,000 多个插件和主题。令人难以置信的是，Obsidian 插件的总下载量已超过 1.2 亿！我们的目标是让任何人都能轻松、安全地构建、分发、发现和使用插件和主题。今天的发布会是……",
+      "source": "Obsidian 官方博客",
+      "published_at": "2026-05-12T00:00:00+00:00",
+      "url": "https://obsidian.md/blog/future-of-plugins/",
+      "image": "",
+      "author": "kepano（CEO）",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Plugin.loadData() 隐藏失败的读取，因此插件会使用默认值覆盖用户保存的设置",
+      "summary": "Plugin.loadData() 隐藏失败的读取，因此插件会用默认值覆盖用户保存的设置。读取用户设置失败绝不能看起来像“该用户没有设置”，在 Obsidian 的 API 中确实如此。现在发生了什么 loadData() 的文档承诺“设置数据，如果尚未保存数据则为 null”。它没有提到其他结果。该代码还做了其他事情。 loadData() 通过 Vault.readJson ，其中......",
+      "source": "Obsidian 开发者论坛·社区讨论",
+      "published_at": "2026-12-23T20:17:27+00:00",
+      "url": "https://forum.obsidian.md/t/plugin-loaddata-hides-failed-reads-so-plugins-overwrite-users-saved-settings-with-defaults/123249",
+      "image": "",
+      "author": "Tamako",
+      "is_recent": false
+    },
+    {
+      "category": "obsidian",
+      "title": "1.16.2",
+      "summary": "https://obsidian.md/changelog/2026-12-22-desktop-v1.16.2/ https://obsidian.md/changelog/2026-12-22-mobile-v1.16.2/",
+      "source": "Obsidian GitHub 发行记录",
+      "published_at": "2026-12-22T21:52:36+00:00",
+      "url": "https://github.com/obsidianmd/obsidian-releases/releases/tag/v1.16.2",
+      "image": "",
+      "author": "lishid",
+      "is_recent": true
+    },
+    {
+      "category": "obsidian",
+      "title": "Obsidian 官方路线图：检测到状态列表变化（非发布日期）",
+      "summary": "正在进行：Background Sync on mobile、MCP、Native interface for iPad、Obsidian for Work；计划中：Apple Watch Quick Capture、Bases support for Publish、Calendar view for Bases、Canvas support for Publish、Hide Markdown syntax、Multiplayer。观察到列表变化。 新出现：Native interface for iPad。 移出旧列表：Android Quick Capture、Date picker、Native interface for mobile。",
+      "source": "Obsidian 官方路线图（自动观察）",
+      "published_at": "2026-12-23T02:59:09.205276+00:00",
+      "date_kind": "observed",
+      "url": "https://obsidian.md/roadmap/",
+      "image": "",
+      "is_recent": false,
+      "impact": "习惯和日程插件可预留通知适配层，但不要依赖尚未发布的接口。"
+    },
+    {
+      "category": "ai",
+      "title": "另一台机器的十四行诗",
+      "summary": "OpenAI 研究人工智能代理团队中意想不到的创造性和社交行为，并探索其对协调和控制的影响。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
+      "summary": "使用 GPT-6.3 Astra 探索新的金融服务 ChatGPT：更强大的财务推理、改进的财务搜索、公司筛选工具和扩展的财务数据。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "动画世界",
+      "summary": "更深入地预览艺术家如何使用 AI 来创建和完善完全可编辑的动画。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "url": "https://openai.com/index/animating-worlds",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI 安全案例方法的更新",
+      "summary": "OpenAI 使用安全案例来决定何时开始或暂停训练运行。我们解释团队如何评估一致性、遏制和监控。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "dev",
+      "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器",
+      "summary": "此更新扩大了秘密扫描的检测范围：秘密扫描添加了 CrowdStrike 和 GoDaddy 检测器的帖子首先出现在 GitHub 博客 上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-23T18:35:45+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "超越预填充解码：通过 TEPD 分解扩展开放权重多模式 LLM",
+      "summary": "标准的预填充解码分解不足以为大规模的多模式法学硕士提供服务。以下是我们如何分解分词器和视觉编码器，以实现更高效的路由和更大的吞吐量。",
+      "source": "Cloudflare Blog",
+      "published_at": "2026-12-23T20:11:04+00:00",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HRKC25689X276V1CN1VY.png",
+      "is_recent": false
+    },
+    {
+      "category": "dev",
+      "title": "秘密扫描增加了 Confluence 检测器",
+      "summary": "此更新扩大了秘密扫描的检测范围：秘密扫描添加了 Confluence 检测器的帖子首先出现在 GitHub 博客 上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-22T17:07:53+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent/",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "market",
+      "title": "Altimeter 的郭士纳在股价“便宜到不容忽视”后重新买入 Nvidia 和 CoreWeave",
+      "summary": "布拉德·格斯特纳 (Brad Gerstner) 在 5 月份削减了公司在人工智能领域的投资后，表示 Nvidia 和 CoreWeave 的大幅抛售使得这些股票变得便宜。",
+      "source": "CNBC",
+      "published_at": "2026-12-23T21:37:12+00:00",
+      "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "通胀持续高企，10年期国债收益率升至5.02%",
+      "summary": "投资者评估了美联储首选的通胀指标，该指标的结果比预期更热。",
+      "source": "CNBC",
+      "published_at": "2026-12-23T21:10:57+00:00",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "高盛一度炙手可热的股票已经降温。什么可能推动 2027 年的反弹",
+      "summary": "高盛最好的日子并不一定已经过去。以下是该银行在新的一年里需要采取的措施来重振股价。",
+      "source": "CNBC",
+      "published_at": "2026-12-23T20:23:56+00:00",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "汤姆·李 (Tom Lee) 捍卫 Bitmine 1.88 亿美元的薪酬方案，因为股票和以太坊遭受了巨大损失",
+      "summary": "比特币今年下跌了约 51%，而以太币则下跌了 48%。",
+      "source": "CNBC",
+      "published_at": "2026-12-24T00:40:47+00:00",
+      "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "SpaceX 表示，它故意放慢了乌克兰境内的 Starlink 速度，“以防止滥用”",
+      "summary": "SpaceX 没有回答到底是埃隆·马斯克在推特上说“真理是战争中的第一个受害者”，还是唐纳德·特朗普呼吁改变星链在乌克兰的运作方式，但它对 10 月份的减速导致了与快速移动设备的连接受到限制，以及是如何限制的，提供了一些澄清。它的帖子解释了商业[...]",
+      "source": "The Verge",
+      "published_at": "2026-12-23T21:40:44+00:00",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "马斯克旗下 SpaceX 表示，因无人机使用而限制乌克兰境内的 Starlink",
+      "summary": "该公司在一份声明中声称乌克兰参与了“广泛的”未经授权的无人机活动，从而证明了其决定的合理性。",
+      "source": "BBC Technology",
+      "published_at": "2026-12-23T23:54:02+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "朋友的 AI 吊坠现在每月 999 美元",
+      "summary": "考虑到人工智能可穿戴设备及其订阅服务的小众吸引力，其价格并不便宜，但 Friend——这家初创公司因在纽约地铁各处张贴 11,000 个广告来推销其人工智能陪伴吊坠而闻名——正在为昂贵的设备设定新的标准。根据 […]，《Friend》现在已被重新设计为“更加优质的体验”。",
+      "source": "The Verge",
+      "published_at": "2026-12-23T14:03:21+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "image": "",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "乌克兰和俄罗斯之间为期两天的圣诞节停火开始",
+      "summary": "乌克兰人希望自春季以来的首次全国休战能够在又一年的战争结束时带来一些缓解。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-24T01:04:46+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "中美同意将贸易休战期延长六个月",
+      "summary": "此举正值特朗普考虑收紧美国芯片限制之际，此举遭到北京方面的批评。",
+      "source": "BBC World",
+      "published_at": "2026-12-24T00:39:29+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "英国 150 多个国防站点实施无人机限制",
+      "summary": "空域限制是在近几个月军事基地发生一系列引人注目的事件之后进行的。",
+      "source": "BBC Top Stories",
+      "published_at": "2026-12-24T00:00:08+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
+      "is_recent": false
+    }
+  ],
+  "count": 24,
+  "source_count": 18,
+  "timezone": "Asia/Shanghai"
+}
