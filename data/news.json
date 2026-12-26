@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T02:50:42.787648+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T02:41:18.493600+00:00",
   "ai_generated": false,
   "machine_translated": true,
   "translation_complete": false,
@@ -29,7 +29,7 @@
     {
       "category": "obsidian",
       "title": "Obsidian 2026 年 10 月",
-      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，我们就......",
+      "summary": "O_O回来了！每年十月，Obsidian社区都会将“我应该做到这一点”变成“我做到了！”无论您一直在修改插件、主题、库、指南还是视频，这个月都是您完成并分享它的时候。今年，Obsidian团队还将开展我们自己的项目，这是一项我们称之为“Obsidian状态”的新调查。进行Obsidian现状调查 五月份，我们推出了新的Obsidian社区，从那时起，新的……",
       "source": "Obsidian 官方博客",
       "published_at": "2026-10-01T00:00:00+00:00",
       "url": "https://obsidian.md/blog/2026-obsidian-october/",
@@ -94,16 +94,6 @@
     },
     {
       "category": "ai",
-      "title": "在 Daybreak 中介绍 GPT‑6.2 网络和网络关键模型",
-      "summary": "了解 GPT-6.2 Cyber​​，这是 OpenAI 用于漏洞研究和二进制逆向工程的最新网络安全模型，可通过 Daybreak Red 抢先体验。",
-      "source": "OpenAI 官方",
-      "published_at": "2026-12-21T00:00:00+00:00",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "image": "",
-      "is_recent": true
-    },
-    {
-      "category": "ai",
       "title": "下一代游戏开发",
       "summary": "OpenAI 使用 GPT-Ada 在两周内构建了两款游戏。我们与电影制作人一起改编了 CRITTERZ，并从头开始建造了 Bite Size Town。",
       "source": "OpenAI 官方",
@@ -114,11 +104,21 @@
     },
     {
       "category": "ai",
-      "title": "借助 GPT-6.3 Astra，新的金融服务 ChatGPT 变得更加智能",
+      "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能",
       "summary": "使用 GPT-6.3 Astra 探索新的金融服务 ChatGPT：更强大的财务推理、改进的财务搜索、公司筛选工具和扩展的财务数据。",
       "source": "OpenAI 官方",
       "published_at": "2026-12-22T19:00:00+00:00",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "image": "",
+      "is_recent": true
+    },
+    {
+      "category": "ai",
+      "title": "OpenAI 安全案例方法的更新",
+      "summary": "OpenAI 使用安全案例来决定何时开始或暂停训练运行。我们解释团队如何评估一致性、遏制和监控。",
+      "source": "OpenAI 官方",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "image": "",
       "is_recent": true
     },
@@ -130,27 +130,47 @@
       "published_at": "2026-12-24T19:35:18+00:00",
       "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
       "image": "",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "dev",
-      "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器",
-      "summary": "此更新扩大了秘密扫描的检测范围：秘密扫描添加了 CrowdStrike 和 GoDaddy 检测器的帖子首先出现在 GitHub 博客 上。",
+      "title": "GitHub Copilot 中的 Claude Opus 5.6 和 Claude Sonnet 5.6",
+      "summary": "Claude Opus 5.6 和 Claude Sonnet 5.6 是 Anthropic 最新的 Opus 和 Sonnet 模型，现已在 GitHub Copilot 中全面发布。 GitHub Copilot 中的 Claude Opus 5.6 和 Claude Sonnet 5.6 帖子首先出现在 GitHub 博客上。",
       "source": "GitHub Changelog",
-      "published_at": "2026-12-23T18:35:45+00:00",
-      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "published_at": "2026-12-21T22:00:36+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
       "image": "",
       "is_recent": true
     },
     {
       "category": "dev",
-      "title": "超越预填充解码：通过 TEPD 分解扩展开放权重多模式 LLM",
-      "summary": "标准的预填充解码分解不足以为大规模的多模式法学硕士提供服务。以下是我们如何分解分词器和视觉编码器，以实现更高效的路由和更大的吞吐量。",
-      "source": "Cloudflare Blog",
-      "published_at": "2026-12-23T20:11:04+00:00",
-      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
-      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HRKC25689X276V1CN1VY.png",
+      "title": "用于完成 SARIF 上传的代码扫描 Webhook",
+      "summary": "现在，您可以知道 GitHub 代码扫描何时完成处理 SARIF 上传，而无需轮询 API。 code_scanning_analysis webhook 在处理结束时发送完成事件，无论是...用于完成 SARIF 上传的代码扫描 webhook 帖子首先出现在 GitHub 博客上。",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-21T08:46:08+00:00",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "image": "",
       "is_recent": true
+    },
+    {
+      "category": "market",
+      "title": "伊朗无人机和美国政治考验海湾地区的人工智能野心",
+      "summary": "这场战争迫使阿拉伯联合酋长国和其他国家捍卫其新兴的人工智能。基础设施。现在，这些国家在获取美国技术方面面临着政治转变。",
+      "source": "NYT Business",
+      "published_at": "2026-12-25T15:34:32+00:00",
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+      "image": "https://static01.nyt.com/images/2026/12/24/multimedia/00Biz-Gulf-AI-05-tchv/00Biz-Gulf-AI-05-tchv-mediumSquareAt3X-v2.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "market",
+      "title": "《人造》电影演员指南：谁扮演萨姆·奥特曼等",
+      "summary": "卢卡·瓜达尼诺 (Luca Guadagnino) 的新电影讲述了 OpenAI 的崛起，安德鲁·加菲尔德 (Andrew Garfield) 饰演山姆·奥尔特曼 (Sam Altman)，影片中充满了科技界的重量级人物。",
+      "source": "NYT Business",
+      "published_at": "2026-12-25T11:58:54+00:00",
+      "url": "https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html",
+      "image": "",
+      "is_recent": false
     },
     {
       "category": "market",
@@ -160,7 +180,7 @@
       "published_at": "2026-12-24T16:45:13+00:00",
       "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
       "image": "https://static01.nyt.com/images/2026/12/24/multimedia/24Biz-Singapore-Megaspeed-qkbt/24Biz-Singapore-Megaspeed-qkbt-mediumSquareAt3X.jpg",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "market",
@@ -170,86 +190,66 @@
       "published_at": "2026-12-24T16:44:04+00:00",
       "url": "https://www.cnbc.com/investingclub/2026/12/24/christmas-eve-rally-lifts-our-stocks-and-why-were-not-sweating-metas-glasses-setback.html",
       "image": "",
-      "is_recent": false
-    },
-    {
-      "category": "market",
-      "title": "吉姆·克莱默 (Jim Cramer) 表示，这 5 只股票可以成为送给孩子的精美圣诞礼物",
-      "summary": "CNBC 的 Jim Cramer 推荐了五只股票，供您的孩子在今年圣诞节购买并持有多年：SpaceX、Anthropic、礼来公司、亚马逊和苹果。",
-      "source": "CNBC",
-      "published_at": "2026-12-24T16:11:59+00:00",
-      "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-      "image": "",
-      "is_recent": false
-    },
-    {
-      "category": "market",
-      "title": "烟草巨头帝国品牌公司 (Imperial Brands) 将以 300 亿英镑的收购退出英国股市",
-      "summary": "拥有大卫杜夫香烟和 Blu Vapes 的帝国品牌公司将成为最新一家退出富时 100 指数的英国大公司。",
-      "source": "BBC Business",
-      "published_at": "2026-12-24T15:28:06+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d15d/live/365de2f0-ff82-11f1-8061-f1fe7bbd3e63.jpg",
-      "is_recent": false
+      "is_recent": true
     },
     {
       "category": "digital",
-      "title": "OS3 软件大改让 Rabbit R1 获得“重生”",
-      "summary": "Rabbit 更新了 R1，这是首批投放市场的专用人工智能设备之一，其新软件被称为“重生”，为那些反响不佳的硬件带来了“重生”。 OS3（被称为“代理操作系统”）现已登陆 R1，此前已于 9 月份在 macOS、Windows 和 Linux 上推出。当[…]",
-      "source": "The Verge",
-      "published_at": "2026-12-24T18:00:00+00:00",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "image": "",
-      "is_recent": false
-    },
-    {
-      "category": "digital",
-      "title": "荷兰禁止​​销售 Meta 智能眼镜",
-      "summary": "Meta 表示将上诉，称这一决定是基于对其产品和隐私保护的“错误评估”。",
+      "title": "德国配音演员担心被人工智能称为不复存在",
+      "summary": "数月来，数百名配音演员一直反对一份合同，他们担心这份合同最终可能会让他们被人工智能取代。",
       "source": "BBC Technology",
-      "published_at": "2026-12-24T16:40:54+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+      "published_at": "2026-12-26T00:15:05+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/012f/live/300b4d20-feec-11f1-9d10-b1d652b84ce0.jpg",
       "is_recent": false
     },
     {
       "category": "digital",
-      "title": "Aqara 功能丰富的智能恒温器仅今天即可享受 25% 的折扣",
-      "summary": "如果今年冬天您的取暖费用已经攀升，那么智能恒温器是一种在不牺牲舒适度的情况下控制能源成本的方法。 Aqara 的 Thermostat Hub W200 是一款功能特别丰富的选择，现在到今天 12 月 24 日结束，它在亚马逊上的历史最低价为 119.99 美元（折扣 40 美元）。阿卡拉的[…]",
+      "title": "中国警告美国芯片法可能导致全球经济混乱",
+      "summary": "特朗普承认，该立法“可能会引发大规模贸易战，甚至更糟”。",
+      "source": "BBC Technology",
+      "published_at": "2026-12-25T14:01:20+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "digital",
+      "title": "黄仁勋和创始人神话的阴暗面",
+      "summary": "让黄仁勋重新掌管英伟达显然是一个糟糕的主意，以至于我很高兴有人会提倡这一点，并且令董事会实际上这样做了感到惊讶。但黄本人想要它 - 他关于愿意回来的帖子表明了他对辞职的遗憾，他得到了 [...]",
       "source": "The Verge",
-      "published_at": "2026-12-24T15:30:00+00:00",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "published_at": "2026-12-25T12:00:00+00:00",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
       "image": "",
       "is_recent": false
     },
     {
       "category": "world",
-      "title": "平安夜风暴给美国带来航班混乱和洪水警告",
-      "summary": "除了旅行中断外，美国和加拿大沿海地区（包括康涅狄格州部分地区）也发布了洪水警告。",
-      "source": "BBC World",
-      "published_at": "2026-12-25T01:21:15+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-      "is_recent": false
-    },
-    {
-      "category": "world",
-      "title": "“沉默让我们害怕”：停火给乌克兰人带来不安的圣诞节平静",
-      "summary": "一个家庭告诉 BBC 的保罗·亚当斯，圣诞节休战并没有给饱受战争困扰的苏梅市带来多少喘息的机会。",
-      "source": "BBC World",
-      "published_at": "2026-12-24T19:53:56+00:00",
-      "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3059/live/8a761170-ffd0-11f1-857b-116d6e26972c.jpg",
-      "is_recent": false
-    },
-    {
-      "category": "world",
-      "title": "刚果河洪水在金沙萨造成数十人死亡",
-      "summary": "官员称，本周一些受害者溺水身亡，其他人则因建筑物倒塌而触电或死亡。",
+      "title": "圣诞节停火到期后俄罗斯对基辅发动导弹袭击",
+      "summary": "基辅市长维塔利·克里琴科报告了该市发生爆炸事件，敦促居民避难。",
       "source": "BBC Top Stories",
-      "published_at": "2026-12-24T23:14:26+00:00",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+      "published_at": "2026-12-26T02:03:46+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "教皇利奥在圣诞祝福中为乌克兰、加沙和苏丹的儿童祈祷",
+      "summary": "教宗谈到了持续冲突的黑暗，以及孤独者和无家可归者所经历的一切。",
+      "source": "BBC World",
+      "published_at": "2026-12-25T16:09:00+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
+      "is_recent": false
+    },
+    {
+      "category": "world",
+      "title": "为什么美国和古巴之间现在关系紧张？",
+      "summary": "一系列经济制裁和特朗普不断升级的军事行动威胁将与古巴的紧张关系推向新高度。",
+      "source": "BBC World",
+      "published_at": "2026-12-25T14:55:53+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
       "is_recent": false
     }
   ],
